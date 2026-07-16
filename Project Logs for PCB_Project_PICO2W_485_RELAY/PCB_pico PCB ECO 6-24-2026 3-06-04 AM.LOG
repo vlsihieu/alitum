@@ -1,0 +1,45 @@
+Removed Pin From Net: NetName=GND Pin=PICO_2W-03
+Removed Pin From Net: NetName=GND Pin=PICO_2W-08
+Removed Pin From Net: NetName=SDA Pin=PICO_2W-09
+Removed Pin From Net: NetName=SCL Pin=PICO_2W-10
+Removed Pin From Net: NetName=NetPICO_2W_11 Pin=PICO_2W-11
+Removed Pin From Net: NetName=NetPICO_2W_12 Pin=PICO_2W-12
+Removed Pin From Net: NetName=GND Pin=PICO_2W-13
+Removed Pin From Net: NetName=NetPICO_2W_14 Pin=PICO_2W-14
+Removed Pin From Net: NetName=NetPICO_2W_15 Pin=PICO_2W-15
+Removed Pin From Net: NetName=GND Pin=PICO_2W-18
+Removed Pin From Net: NetName=UART_TX Pin=PICO_2W-21
+Removed Pin From Net: NetName=UART_RX Pin=PICO_2W-22
+Removed Pin From Net: NetName=GND Pin=PICO_2W-23
+Removed Pin From Net: NetName=GPIO_INIT Pin=PICO_2W-24
+Removed Pin From Net: NetName=GPIO_RST Pin=PICO_2W-25
+Removed Pin From Net: NetName=GND Pin=PICO_2W-28
+Removed Pin From Net: NetName=GND Pin=PICO_2W-33
+Removed Pin From Net: NetName=NetC13_2 Pin=PICO_2W-36
+Removed Pin From Net: NetName=GND Pin=PICO_2W-38
+Removed Pin From Net: NetName=+5 Pin=PICO_2W-40
+Change Component Comment : Designator=C8 Old Comment=100nF New Comment=100nF/400V/10mm
+Added Component: Designator=PICO_2W(PICO_2WPCB)
+Added Pin To Net: NetName=GND Pin=PICO_2W-03
+Added Pin To Net: NetName=GND Pin=PICO_2W-08
+Added Pin To Net: NetName=SDA Pin=PICO_2W-09
+Added Pin To Net: NetName=SCL Pin=PICO_2W-10
+Added Pin To Net: NetName=NetPICO_2W_11 Pin=PICO_2W-11
+Added Pin To Net: NetName=NetPICO_2W_12 Pin=PICO_2W-12
+Added Pin To Net: NetName=GND Pin=PICO_2W-13
+Added Pin To Net: NetName=NetPICO_2W_14 Pin=PICO_2W-14
+Added Pin To Net: NetName=NetPICO_2W_15 Pin=PICO_2W-15
+Added Pin To Net: NetName=GND Pin=PICO_2W-18
+Added Pin To Net: NetName=UART_TX Pin=PICO_2W-21
+Added Pin To Net: NetName=UART_RX Pin=PICO_2W-22
+Added Pin To Net: NetName=GND Pin=PICO_2W-23
+Added Pin To Net: NetName=GPIO_INIT Pin=PICO_2W-24
+Added Pin To Net: NetName=GPIO_RST Pin=PICO_2W-25
+Added Pin To Net: NetName=GND Pin=PICO_2W-28
+Added Pin To Net: NetName=GND Pin=PICO_2W-33
+Added Pin To Net: NetName=NetC13_2 Pin=PICO_2W-36
+Added Pin To Net: NetName=GND Pin=PICO_2W-38
+Added Pin To Net: NetName=+5 Pin=PICO_2W-40
+Added Room: Name=Designator
+Added Room: Name=Designator
+Added Room: Name=Designator

@@ -1,0 +1,8 @@
+Removed Pin From Net: NetName=NetC8_1 Pin=C8-1
+Removed Pin From Net: NetName=NetC8_2 Pin=C8-2
+Added Component: Designator=C8(C-FILM-CBB-P10.0-12.3X6.0X11.0MM-TH)
+Added Pin To Net: NetName=NetC8_1 Pin=C8-1
+Added Pin To Net: NetName=NetC8_2 Pin=C8-2
+Change Room Name: Old Name=Designator_3 New Name=Designator
+Added Room: Name=Designator
+Added Room: Name=Designator

@@ -1,0 +1,407 @@
+<html>
+<head>
+<META http-equiv="Content-Type" content="text/html">
+<style type="text/css">
+		h1, h2, h3, h4, h5, h6 { 
+			font-family : segoe ui;
+			color : black;
+			background-color : #EDE7D9;
+			padding: 0.3em;
+		}
+
+		h1 {
+			font-size: 1.2em;
+		}		
+
+		h2 {
+			font-size: 1.2em;
+		}
+
+		body { 
+			font-family : segoe ui;
+		}
+
+		td, th {  
+			padding: 0.5em;
+			text-align : left;
+		}
+		th { 
+			background-color : #EEEEEE;
+		
+		}
+		th.column1, td.column1 { 
+			width : 50%; 
+		}
+
+        th.column2, td.column2 {
+            width : 25%;
+        }
+
+		table { 
+			width : 100%; 
+            font-size: 0.9em;
+		}
+		.front_matter, .front_matter_column1, .front_matter_column2, .front_matter_column3
+		{
+			left : 0;
+			top : 0;
+			padding: 0em;
+			padding-top : 0.1em;
+			border : 0px solid black;
+			width : 100%;
+			vertical-align: top;
+			text-align: left;
+		}
+
+		.front_matter_column1 {
+			width : 5em;
+			font-weight: bold;
+		}
+
+		.front_matter_column2 {
+			width: 0.1em;
+		}
+
+		.front_matter_column3 {
+			width : auto;
+		}
+
+		.total_column1, .total_column {
+			font-weight : bold;
+		}
+		.total_column1 {
+			text-align : left;
+		}
+		.warning, .error { 
+			color : red;
+			font-weight : bold;
+		}	
+		tr.onmouseout_odd { 
+			background-color : #white;
+		}
+		tr.onmouseout_even { 
+			background-color : #FAFAFA;
+		}
+		tr.onmouseover_odd, tr.onmouseover_even { 
+			background-color : #EEEEEE;
+		} 
+		a:link, a:visited, .q a:link,.q a:active,.q {
+			color: #21489e; 
+		}
+		a:link.callback, a:visited.callback { 
+			color: #21489e;
+		}
+		a:link.customize, a:visited.customize {
+			color: #C0C0C0;
+			position: absolute; 
+			right: 10px;
+		}	
+		p.contents_level1 {
+			font-weight : bold;
+			font-size : 110%;
+			margin : 0.5em;
+		}
+		p.contents_level2 {
+			position : relative;
+			left : 20px;
+			margin : 0.5em;
+		}
+	</style><script type="text/javascript">
+		function coordToMils(coord) {
+			var number = coord / 10000;
+			
+			if (number != number.toFixed(3))
+				number = number.toFixed(3);
+			
+			return number + 'mil'
+		}
+
+		function coordToMM(coord) {
+			var number = 0.0254 * coord / 10000;
+			
+			if (number != number.toFixed(4))
+				number = number.toFixed(4);
+			
+			return number + 'mm'
+		}
+	
+		function convertCoord(coordNode, units) {
+			for (var i = 0; i < coordNode.childNodes.length; i++) {
+				coordNode.removeChild(coordNode.childNodes[i]);		
+			}
+
+			var coord = coordNode.getAttribute('value');
+			if (coord != null) {
+				if (units == 'mm') {	
+					textNode = document.createTextNode(coordToMM(coord));
+					coordNode.appendChild(textNode);
+				} else if (units == 'mil') {
+					textNode = document.createTextNode(coordToMils(coord));		
+					coordNode.appendChild(textNode);	
+				}
+			}
+		}
+	
+		function convertUnits(unitNode, units) {
+			for (var i = 0; i < unitNode.childNodes.length; i++) {
+				unitNode.removeChild(unitNode.childNodes[i]);		
+			}
+		
+			textNode = document.createTextNode(units); 
+			unitNode.appendChild(textNode);
+		}
+	
+		function changeUnits(radio_input, units) {
+			if (radio_input.checked) {
+			
+				var elements = document.getElementsByName('coordinate');
+				if (elements) {
+					for (var i = 0; i < elements.length; i++) {
+						convertCoord(elements[i], units);
+					}
+				}
+	
+				var elements = document.getElementsByName('units');
+				if (elements) {
+					for (var i = 0; i < elements.length; i++) {
+						convertUnits(elements[i], units);
+					}
+				}
+			}
+		}	
+	</script><title>Move Component(s) Origin to Grid</title>
+</head>
+<body onload=""><img ALT="Altium" src="
+			file://C:\Users\Public\Documents\Altium\AD21\Templates\AD_logo.png
+		"><a href="dxpprocess://Client:SetupPreferences?Server=PCB|PageName=Reports" class="customize"><acronym title="dxpprocess://Client:SetupPreferences?Server=PCB|PageName=Reports">customize</acronym></a><h1>Move Component(s) Origin to Grid</h1>
+<table class="front_matter">
+<tr class="front_matter">
+<td class="front_matter_column1">Date:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3">7/16/2026</td>
+</tr>
+<tr class="front_matter">
+<td class="front_matter_column1">Time:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3">9:46:03 PM</td>
+</tr>
+<tr class="front_matter">
+<td class="front_matter_column1">Elapsed Time:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3">00:00:00</td>
+</tr>
+<tr class="front_matter">
+<td class="front_matter_column1">Filename:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3"><a href="file:///D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc" class="file"><acronym title="D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc">D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc</acronym></a></td>
+</tr>
+</table><a name="IDRA3C0F5HR3CUO2SC30VTY32RPDTGZKM1STZPPDFIXZ5DTNFBF4CJ"><h2>Components Origin</h2></a><a name="IDUXZAFZF5OIDXFDYMJMGVYRZPKBYJYYESKDH224JFDKZEO035I0HO"><table>
+<tr>
+<th style="text-align : left" colspan="1" class="warning"></th>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4251.415mil|Location2.X=4927.937mil|Location1.Y=1219.063mil|Location2.Y=1336.103mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4251.415mil|Location2.X=4927.937mil|Location1.Y=1219.063mil|Location2.Y=1336.103mil|Absolute=True">SIP Component JP2-JP 1x6 2.54 (111.1mm,32.334mm) on Top Layer</acronym></a> - Component origin is already ON grid.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4243.415mil|Location2.X=4726.937mil|Location1.Y=1567.063mil|Location2.Y=1674.937mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4243.415mil|Location2.X=4726.937mil|Location1.Y=1567.063mil|Location2.Y=1674.937mil|Absolute=True">SIP Component JP1-JP 1x4 2.54 (111.074mm,41.173mm) on Top Layer</acronym></a> - Component origin is already ON grid.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6200.177mil|Location2.X=6444.984mil|Location1.Y=2371.016mil|Location2.Y=2472.984mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6200.177mil|Location2.X=6444.984mil|Location1.Y=2371.016mil|Location2.Y=2472.984mil|Absolute=True">SMT Small Component C8-22uF (161.239mm,61.519mm) on Top Layer</acronym></a> - Component origin is already ON grid. - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6269.167mil|Location2.X=6578.833mil|Location1.Y=1053.167mil|Location2.Y=1362.833mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6269.167mil|Location2.X=6578.833mil|Location1.Y=1053.167mil|Location2.Y=1362.833mil|Absolute=True">Component P4-PAD_CIR (163.17mm,30.683mm) on Top Layer</acronym></a> - Component origin is already ON grid.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6245.167mil|Location2.X=6554.833mil|Location1.Y=4645.167mil|Location2.Y=4954.833mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6245.167mil|Location2.X=6554.833mil|Location1.Y=4645.167mil|Location2.Y=4954.833mil|Absolute=True">Component P3-PAD_CIR (162.56mm,121.92mm) on Top Layer</acronym></a> - Component origin is already ON grid.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4517.786mil|Location2.X=4827.453mil|Location1.Y=3086.598mil|Location2.Y=3396.265mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4517.786mil|Location2.X=4827.453mil|Location1.Y=3086.598mil|Location2.Y=3396.265mil|Absolute=True">Component P1-PAD_CIR (118.685mm,82.332mm) on Top Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5152.675mil|Location2.X=5686.984mil|Location1.Y=1416.289mil|Location2.Y=1657.984mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5152.675mil|Location2.X=5686.984mil|Location1.Y=1416.289mil|Location2.Y=1657.984mil|Absolute=True">Small Component CX1-0.1uF (137.693mm,39.929mm) on Top Layer</acronym></a> - Component origin is already ON grid.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4236.614mil|Location2.X=5125.663mil|Location1.Y=1939.173mil|Location2.Y=4005mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4236.614mil|Location2.X=5125.663mil|Location1.Y=1939.173mil|Location2.Y=4005mil|Absolute=True">DIP Component PICO_2W-PICO (83.82mm,75.946mm) on Top Layer</acronym></a> - Component origin is already ON grid.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5744.016mil|Location2.X=6227.711mil|Location1.Y=4774.016mil|Location2.Y=5265.984mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5744.016mil|Location2.X=6227.711mil|Location1.Y=4774.016mil|Location2.Y=5265.984mil|Absolute=True">Small Component VIN-2EDGR-P5.08-2P-TH (151.13mm,123.19mm) on Top Layer</acronym></a> - Component origin is already ON grid.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4281.693mil|Location2.X=4564.711mil|Location1.Y=4103.346mil|Location2.Y=4396.654mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4281.693mil|Location2.X=4564.711mil|Location1.Y=4103.346mil|Location2.Y=4396.654mil|Absolute=True">SOIC Component U3-MAX3485-SM (111.76mm,107.95mm) on Top Layer</acronym></a> - Component origin is already ON grid. - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5899.016mil|Location2.X=6350.984mil|Location1.Y=2729.016mil|Location2.Y=2980.711mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5899.016mil|Location2.X=6350.984mil|Location1.Y=2729.016mil|Location2.Y=2980.711mil|Absolute=True">Component U2-PC817-SM (155.575mm,71.755mm) on Top Layer</acronym></a> - Component origin is already ON grid. - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5440.748mil|Location2.X=5727.711mil|Location1.Y=3716.386mil|Location2.Y=4021.654mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5440.748mil|Location2.X=5727.711mil|Location1.Y=3716.386mil|Location2.Y=4021.654mil|Absolute=True">Component U1-LMR14030 (140.97mm,98.425mm) on Top Layer</acronym></a> - Component origin is already ON grid. - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4170.482mil|Location2.X=4575.984mil|Location1.Y=4439.016mil|Location2.Y=4667.711mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4170.482mil|Location2.X=4575.984mil|Location1.Y=4439.016mil|Location2.Y=4667.711mil|Absolute=True">Small Component S2-SW-DIP-1P-TH (111.125mm,114.935mm) on Top Layer</acronym></a> - Component origin is already ON grid.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5389.016mil|Location2.X=5618.711mil|Location1.Y=2574.016mil|Location2.Y=2979.614mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5389.016mil|Location2.X=5618.711mil|Location1.Y=2574.016mil|Location2.Y=2979.614mil|Absolute=True">Small Component S1-SW-DIP-1P-TH (139.065mm,70.485mm) on Top Layer</acronym></a> - Component origin is already ON grid.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5766.675mil|Location2.X=6395.984mil|Location1.Y=1593.016mil|Location2.Y=2412.711mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5766.675mil|Location2.X=6395.984mil|Location1.Y=1593.016mil|Location2.Y=2412.711mil|Absolute=True">Component RL1-RLY-SRD-05VDC-SL-C-TH (154.559mm,50.14mm) on Top Layer</acronym></a> - Component origin is already ON grid. - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4214.289mil|Location2.X=4413.551mil|Location1.Y=1415.675mil|Location2.Y=1518.325mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4214.289mil|Location2.X=4413.551mil|Location1.Y=1415.675mil|Location2.Y=1518.325mil|Absolute=True">SMT Small Component R21-10k (110.327mm,37.16mm) on Top Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4449.016mil|Location2.X=4715.229mil|Location1.Y=1421.016mil|Location2.Y=1504.984mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4449.016mil|Location2.X=4715.229mil|Location1.Y=1421.016mil|Location2.Y=1504.984mil|Absolute=True">SMT Small Component R20-10k (114.783mm,37.16mm) on Top Layer</acronym></a> - Component origin is already ON grid. - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4733.016mil|Location2.X=4819.343mil|Location1.Y=4408.319mil|Location2.Y=4594.984mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4733.016mil|Location2.X=4819.343mil|Location1.Y=4408.319mil|Location2.Y=4594.984mil|Absolute=True">SMT Small Component R19-4.7k (121.285mm,114.935mm) on Top Layer</acronym></a> - Component origin is already ON grid. - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4607.657mil|Location2.X=4691.984mil|Location1.Y=4410.319mil|Location2.Y=4594.984mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4607.657mil|Location2.X=4691.984mil|Location1.Y=4410.319mil|Location2.Y=4594.984mil|Absolute=True">SMT Small Component R18-120R (118.11mm,114.935mm) on Top Layer</acronym></a> - Component origin is already ON grid. - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4151.849mil|Location2.X=4256.151mil|Location1.Y=4725.415mil|Location2.Y=4924.417mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4151.849mil|Location2.X=4256.151mil|Location1.Y=4725.415mil|Location2.Y=4924.417mil|Absolute=True">SMT Small Component R17-4.7k (107.01mm,123.303mm) on Top Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5505.016mil|Location2.X=5656.277mil|Location1.Y=2433.016mil|Location2.Y=2572.711mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5505.016mil|Location2.X=5656.277mil|Location1.Y=2433.016mil|Location2.Y=2572.711mil|Absolute=True">SMT Small Component R16-1k (141.605mm,62.865mm) on Top Layer</acronym></a> - Component origin is already ON grid. - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5303.289mil|Location2.X=5449.949mil|Location1.Y=2400.723mil|Location2.Y=2544.777mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5303.289mil|Location2.X=5449.949mil|Location1.Y=2400.723mil|Location2.Y=2544.777mil|Absolute=True">SMT Small Component R15-330R (137.362mm,62.86mm) on Top Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5908.016mil|Location2.X=6013.151mil|Location1.Y=2505.016mil|Location2.Y=2698.585mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5908.016mil|Location2.X=6013.151mil|Location1.Y=2505.016mil|Location2.Y=2698.585mil|Absolute=True">SMT Small Component R14-10k (151.13mm,65.405mm) on Top Layer</acronym></a> - Component origin is already ON grid. - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5707.849mil|Location2.X=5849.984mil|Location1.Y=2573.016mil|Location2.Y=2711.585mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5707.849mil|Location2.X=5849.984mil|Location1.Y=2573.016mil|Location2.Y=2711.585mil|Absolute=True">SMT Small Component R13-470R (146.812mm,66.421mm) on Top Layer</acronym></a> - Component origin is already ON grid. - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5753.723mil|Location2.X=5862.277mil|Location1.Y=2769.583mil|Location2.Y=2981.711mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5753.723mil|Location2.X=5862.277mil|Location1.Y=2769.583mil|Location2.Y=2981.711mil|Absolute=True">SMT Small Component R12-470R (147.32mm,72.125mm) on Top Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6458mil|Location2.X=6554.747mil|Location1.Y=2780.016mil|Location2.Y=2995.422mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6458mil|Location2.X=6554.747mil|Location1.Y=2780.016mil|Location2.Y=2995.422mil|Absolute=True">SMT Small Component R11-10k (165.1mm,72.39mm) on Top Layer</acronym></a> - Component origin is already ON grid. - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5174.016mil|Location2.X=5593.711mil|Location1.Y=1716.723mil|Location2.Y=1931.984mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5174.016mil|Location2.X=5593.711mil|Location1.Y=1716.723mil|Location2.Y=1931.984mil|Absolute=True">Small Component R10-100R/1W (136.652mm,46.38mm) on Top Layer</acronym></a> - Component origin is already ON grid.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5173.289mil|Location2.X=5317.335mil|Location1.Y=3721.482mil|Location2.Y=3863.595mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5173.289mil|Location2.X=5317.335mil|Location1.Y=3721.482mil|Location2.Y=3863.595mil|Absolute=True">SMT Small Component R9-46.4k/1% (133.994mm,96.358mm) on Top Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5323.016mil|Location2.X=5520.711mil|Location1.Y=4087.016mil|Location2.Y=4170.984mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5323.016mil|Location2.X=5520.711mil|Location1.Y=4087.016mil|Location2.Y=4170.984mil|Absolute=True">SMT Small Component R8-49.9k/1% (136.982mm,104.877mm) on Top Layer</acronym></a> - Component origin is already ON grid. - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5376.016mil|Location2.X=5515.984mil|Location1.Y=3385.289mil|Location2.Y=3526.984mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5376.016mil|Location2.X=5515.984mil|Location1.Y=3385.289mil|Location2.Y=3526.984mil|Absolute=True">SMT Small Component R7-56.2k/1% (138.328mm,88.519mm) on Top Layer</acronym></a> - Component origin is already ON grid. - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6230.016mil|Location2.X=6436.196mil|Location1.Y=4143.967mil|Location2.Y=4241.984mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6230.016mil|Location2.X=6436.196mil|Location1.Y=4143.967mil|Location2.Y=4241.984mil|Absolute=True">SMT Small Component R6-1k/0805/50V (160.02mm,106.68mm) on Top Layer</acronym></a> - Component origin is already ON grid. - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6383.016mil|Location2.X=6531.711mil|Location1.Y=3902.482mil|Location2.Y=4044.984mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6383.016mil|Location2.X=6531.711mil|Location1.Y=3902.482mil|Location2.Y=4044.984mil|Absolute=True">SMT Small Component R5-22k (163.195mm,100.965mm) on Top Layer</acronym></a> - Component origin is already ON grid. - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5173.289mil|Location2.X=5317.335mil|Location1.Y=3520.482mil|Location2.Y=3663.595mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5173.289mil|Location2.X=5317.335mil|Location1.Y=3520.482mil|Location2.Y=3663.595mil|Absolute=True">SMT Small Component R4-10k (133.994mm,91.278mm) on Top Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5173.289mil|Location2.X=5316.984mil|Location1.Y=3914.482mil|Location2.Y=4055.417mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5173.289mil|Location2.X=5316.984mil|Location1.Y=3914.482mil|Location2.Y=4055.417mil|Absolute=True">SMT Small Component R3-274k/1% (133.985mm,101.23mm) on Top Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5994.289mil|Location2.X=6194.984mil|Location1.Y=4158.016mil|Location2.Y=4241.984mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5994.289mil|Location2.X=6194.984mil|Location1.Y=4158.016mil|Location2.Y=4241.984mil|Absolute=True">SMT Small Component R2-100k/0805/50V (155.575mm,106.68mm) on Top Layer</acronym></a> - Component origin is already ON grid. - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5542.016mil|Location2.X=5681.984mil|Location1.Y=3385.289mil|Location2.Y=3525.984mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5542.016mil|Location2.X=5681.984mil|Location1.Y=3385.289mil|Location2.Y=3525.984mil|Absolute=True">SMT Small Component R1-100k1% (142.545mm,88.494mm) on Top Layer</acronym></a> - Component origin is already ON grid. - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5509.016mil|Location2.X=5698.711mil|Location1.Y=2242.482mil|Location2.Y=2401.772mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5509.016mil|Location2.X=5698.711mil|Location1.Y=2242.482mil|Location2.Y=2401.772mil|Absolute=True">SMT Small Component Q3-S8050(J3Y)-SM (141.605mm,59.055mm) on Top Layer</acronym></a> - Component origin is already ON grid. - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6050.984mil|Location2.X=6212.518mil|Location1.Y=2509.016mil|Location2.Y=2695.711mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6050.984mil|Location2.X=6212.518mil|Location1.Y=2509.016mil|Location2.Y=2695.711mil|Absolute=True">SMT Small Component Q2-2N3904(1AM)-SM (155.645mm,65.405mm) on Top Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5947.289mil|Location2.X=6332.417mil|Location1.Y=3638.449mil|Location2.Y=4111.551mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5947.289mil|Location2.X=6332.417mil|Location1.Y=3638.449mil|Location2.Y=4111.551mil|Absolute=True">SMT Small Component Q1-AOD4185 (156.845mm,98.425mm) on Top Layer</acronym></a> - Component origin is already ON grid. - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6379.016mil|Location2.X=6532.711mil|Location1.Y=3646.771mil|Location2.Y=3810.984mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6379.016mil|Location2.X=6532.711mil|Location1.Y=3646.771mil|Location2.Y=3810.984mil|Absolute=True">SMT Small Component POW-LED-CHIP-SM (163.195mm,94.615mm) on Top Layer</acronym></a> - Component origin is already ON grid. - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5166.337mil|Location2.X=5320.984mil|Location1.Y=3243.639mil|Location2.Y=3464.361mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5166.337mil|Location2.X=5320.984mil|Location1.Y=3243.639mil|Location2.Y=3464.361mil|Absolute=True">SMT Small Component POW_5V-LED-CHIP-SM (133.985mm,85.725mm) on Top Layer</acronym></a> - Component origin is already ON grid. - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6254.016mil|Location2.X=6407.241mil|Location1.Y=2499.449mil|Location2.Y=2725.327mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6254.016mil|Location2.X=6407.241mil|Location1.Y=2499.449mil|Location2.Y=2725.327mil|Absolute=True">SMT Small Component LED_RED-LED-CHIP-SM (160.02mm,65.67mm) on Top Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5305.289mil|Location2.X=5453.949mil|Location1.Y=2212.675mil|Location2.Y=2375.344mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5305.289mil|Location2.X=5453.949mil|Location1.Y=2212.675mil|Location2.Y=2375.344mil|Absolute=True">SMT Small Component LD1-LED-CHIP-SM (137.362mm,58.15mm) on Top Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6018.898mil|Location2.X=6410.711mil|Location1.Y=3261.22mil|Location2.Y=3538.78mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6018.898mil|Location2.X=6410.711mil|Location1.Y=3261.22mil|Location2.Y=3538.78mil|Absolute=True">SMT Small Component L1-WE-XHMI_6060 / 10uH (157.48mm,86.36mm) on Top Layer</acronym></a> - Component origin is already ON grid. - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4934.016mil|Location2.X=5091.681mil|Location1.Y=4320.016mil|Location2.Y=4631.984mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4934.016mil|Location2.X=5091.681mil|Location1.Y=4320.016mil|Location2.Y=4631.984mil|Absolute=True">Small Component JPOW-JP1X3-P2.54-TH (126.746mm,113.69mm) on Top Layer</acronym></a> - Component origin is already ON grid.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4739.37mil|Location2.X=4910.63mil|Location1.Y=4020.289mil|Location2.Y=4220.866mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4739.37mil|Location2.X=4910.63mil|Location1.Y=4020.289mil|Location2.Y=4220.866mil|Absolute=True">Component IC1-ME6211C33M5G (122.555mm,105.41mm) on Top Layer</acronym></a> - Component origin is already ON grid. - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5139.016mil|Location2.X=5370.711mil|Location1.Y=4329.016mil|Location2.Y=4625.518mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5139.016mil|Location2.X=5370.711mil|Location1.Y=4329.016mil|Location2.Y=4625.518mil|Absolute=True">SMT Small Component F2-63V/1A (132.715mm,113.665mm) on Top Layer</acronym></a> - Component origin is already ON grid. - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5981.289mil|Location2.X=6210.984mil|Location1.Y=4276.386mil|Location2.Y=4570.984mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5981.289mil|Location2.X=6210.984mil|Location1.Y=4276.386mil|Location2.Y=4570.984mil|Absolute=True">SMT Small Component F1-63V/1.5A (155.575mm,112.395mm) on Top Layer</acronym></a> - Component origin is already ON grid. - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4513.516mil|Location2.X=4641.484mil|Location1.Y=4631.415mil|Location2.Y=4975.984mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4513.516mil|Location2.X=4641.484mil|Location1.Y=4631.415mil|Location2.Y=4975.984mil|Absolute=True">SMT Small Component D5-SMAJ-CA-SM (116.256mm,122.682mm) on Top Layer</acronym></a> - Component origin is already ON grid. - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4340.516mil|Location2.X=4469.392mil|Location1.Y=4634.415mil|Location2.Y=4977.725mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4340.516mil|Location2.X=4469.392mil|Location1.Y=4634.415mil|Location2.Y=4977.725mil|Absolute=True">SMT Small Component D4-SMAJ-CA-SM (111.862mm,122.726mm) on Top Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6449.016mil|Location2.X=6550.984mil|Location1.Y=2445.289mil|Location2.Y=2730.984mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6449.016mil|Location2.X=6550.984mil|Location1.Y=2445.289mil|Location2.Y=2730.984mil|Absolute=True">SMT Small Component D3-1N4148(LL4148)-SM (165.1mm,66.675mm) on Top Layer</acronym></a> - Component origin is already ON grid. - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6260.516mil|Location2.X=6447.711mil|Location1.Y=4279.016mil|Location2.Y=4570.984mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=6260.516mil|Location2.X=6447.711mil|Location1.Y=4279.016mil|Location2.Y=4570.984mil|Absolute=True">SMT Small Component D2-SMAJ-CA-SM/SMAJ43A (160.655mm,112.395mm) on Top Layer</acronym></a> - Component origin is already ON grid. - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5810.516mil|Location2.X=5938.484mil|Location1.Y=3647.289mil|Location2.Y=4020.984mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5810.516mil|Location2.X=5938.484mil|Location1.Y=3647.289mil|Location2.Y=4020.984mil|Absolute=True">SMT Small Component D1-1N5824(SS54)-SM (149.225mm,98.425mm) on Top Layer</acronym></a> - Component origin is already ON grid. - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4694.016mil|Location2.X=5705.984mil|Location1.Y=4774.016mil|Location2.Y=5265.984mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4694.016mil|Location2.X=5705.984mil|Location1.Y=4774.016mil|Location2.Y=5265.984mil|Absolute=True">SIP Component RS485-2EDGR-P5.08-5P-TH (132.08mm,123.19mm) on Top Layer</acronym></a> - Component origin is already ON grid.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5400.337mil|Location2.X=6105.984mil|Location1.Y=909.016mil|Location2.Y=1400.984mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5400.337mil|Location2.X=6105.984mil|Location1.Y=909.016mil|Location2.Y=1400.984mil|Absolute=True">Small Component OUT_RELAY-2EDGR-P5.08-3P-TH (147.32mm,33.655mm) on Top Layer</acronym></a> - Component origin is already ON grid.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4762.289mil|Location2.X=4978.984mil|Location1.Y=1417.723mil|Location2.Y=1526.277mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4762.289mil|Location2.X=4978.984mil|Location1.Y=1417.723mil|Location2.Y=1526.277mil|Absolute=True">SMT Small Component C14-100nF (124.612mm,37.287mm) on Top Layer</acronym></a> - Component origin is already ON grid. - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4098.289mil|Location2.X=4247.984mil|Location1.Y=4070.016mil|Location2.Y=4215.984mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4098.289mil|Location2.X=4247.984mil|Location1.Y=4070.016mil|Location2.Y=4215.984mil|Absolute=True">SMT Small Component C13-100nF (106.782mm,105.232mm) on Top Layer</acronym></a> - Component origin is already ON grid. - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4752.016mil|Location2.X=4900.277mil|Location1.Y=4256.016mil|Location2.Y=4401.711mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4752.016mil|Location2.X=4900.277mil|Location1.Y=4256.016mil|Location2.Y=4401.711mil|Absolute=True">SMT Small Component C12-100nF (122.555mm,109.22mm) on Top Layer</acronym></a> - Component origin is already ON grid. - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4599.016mil|Location2.X=4700.984mil|Location1.Y=4078.016mil|Location2.Y=4334.711mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4599.016mil|Location2.X=4700.984mil|Location1.Y=4078.016mil|Location2.Y=4334.711mil|Absolute=True">SMT Small Component C11-22uF/1206 (118.11mm,106.045mm) on Top Layer</acronym></a> - Component origin is already ON grid. - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4949.016mil|Location2.X=5110.711mil|Location1.Y=4070.723mil|Location2.Y=4271.984mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4949.016mil|Location2.X=5110.711mil|Location1.Y=4070.723mil|Location2.Y=4271.984mil|Absolute=True">SMT Small Component C10-22uF/1206 (127mm,106.045mm) on Top Layer</acronym></a> - Component origin is already ON grid. - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4095.289mil|Location2.X=4243.984mil|Location1.Y=4227.016mil|Location2.Y=4376.518mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4095.289mil|Location2.X=4243.984mil|Location1.Y=4227.016mil|Location2.Y=4376.518mil|Absolute=True">SMT Small Component C9-100nF (106.68mm,109.22mm) on Top Layer</acronym></a> - Component origin is already ON grid. - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5487.449mil|Location2.X=5698.577mil|Location1.Y=3581.016mil|Location2.Y=3668.984mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5487.449mil|Location2.X=5698.577mil|Location1.Y=3581.016mil|Location2.Y=3668.984mil|Absolute=True">SMT Small Component C7-20nF/50V (141.235mm,92.075mm) on Top Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5706.016mil|Location2.X=5793.984mil|Location1.Y=3816.289mil|Location2.Y=4022.984mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5706.016mil|Location2.X=5793.984mil|Location1.Y=3816.289mil|Location2.Y=4022.984mil|Absolute=True">SMT Small Component C6-100nF/50V (146.05mm,100.33mm) on Top Layer</acronym></a> - Component origin is already ON grid. - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5709.016mil|Location2.X=6054.711mil|Location1.Y=3019.016mil|Location2.Y=3380.984mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5709.016mil|Location2.X=6054.711mil|Location1.Y=3019.016mil|Location2.Y=3380.984mil|Absolute=True">SMT Small Component C5-10V/220uF (148.59mm,81.28mm) on Top Layer</acronym></a> - Component origin is already ON grid. - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5316.712mil|Location2.X=5665.984mil|Location1.Y=3019.016mil|Location2.Y=3380.984mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5316.712mil|Location2.X=5665.984mil|Location1.Y=3019.016mil|Location2.Y=3380.984mil|Absolute=True">SMT Small Component C4-10V/220uF (140.335mm,81.28mm) on Top Layer</acronym></a> - Component origin is already ON grid. - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5379.016mil|Location2.X=5947.711mil|Location1.Y=4214.016mil|Location2.Y=4635.984mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5379.016mil|Location2.X=5947.711mil|Location1.Y=4214.016mil|Location2.Y=4635.984mil|Absolute=True">SMT Small Component C3-50V/220uF (143.51mm,112.395mm) on Top Layer</acronym></a> - Component origin is already ON grid. - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5768.945mil|Location2.X=5915.518mil|Location1.Y=3439.012mil|Location2.Y=3584.711mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5768.945mil|Location2.X=5915.518mil|Location1.Y=3439.012mil|Location2.Y=3584.711mil|Absolute=True">SMT Small Component C2-100nF/25V (148.385mm,88.468mm) on Top Layer</acronym></a> - Component pads are OFF grid. No action taken.</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5677.016mil|Location2.X=5902.711mil|Location1.Y=4081.016mil|Location2.Y=4168.984mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=D:\ckuo\13072026\PCB_Project_PICO2W_485_RELAY_0708_HOTFIX\PCB_Project_PICO2W_485_RELAY\PCB_pico.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=5677.016mil|Location2.X=5902.711mil|Location1.Y=4081.016mil|Location2.Y=4168.984mil|Absolute=True">SMT Small Component C1-100nF/50V (146.05mm,104.775mm) on Top Layer</acronym></a> - Component origin is already ON grid. - Component pads are OFF grid. No action taken.</td>
+</tr>
+</table></a><hr color="#EEEEEE"><a href="#top" style="font-size: 0.9em">Back to top</a><br><br></body>
+</html>

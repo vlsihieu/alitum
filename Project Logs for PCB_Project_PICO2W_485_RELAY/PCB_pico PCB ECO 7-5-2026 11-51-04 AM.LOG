@@ -1,0 +1,10 @@
+Added Component: Designator=P1(PCBComponent_1)
+Added Component: Designator=P2(PCBComponent_1)
+Added Component: Designator=P3(PCBComponent_1)
+Added Component: Designator=P4(PCBComponent_1)
+Added Class: Name=MAIN
+Change Room Name: Old Name=Designator_3 New Name=Designator
+Change Room Name: Old Name=Designator_2 New Name=MAIN
+Change Room Scope: Old Scope=InComponentClass('Designator') New Scope=InComponentClass('MAIN')
+Added Room: Name=Designator
+Added Room: Name=Designator

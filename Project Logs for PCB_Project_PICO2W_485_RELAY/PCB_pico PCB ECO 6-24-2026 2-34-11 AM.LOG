@@ -1,0 +1,312 @@
+Added Component: Designator=C1(C-CHIP-0805-T0.95-SM)
+Added Component: Designator=C2(C-CHIP-0805-T0.95-SM)
+Added Component: Designator=C3(C-ELEC-ALU-G-10.0X10.2MM-SM)
+Added Component: Designator=C4(C-ELEC-ALU-D-6.3X5.4MM-SM)
+Added Component: Designator=C5(C-ELEC-ALU-D-6.3X5.4MM-SM)
+Added Component: Designator=C6(C-CHIP-0805-T0.95-SM)
+Added Component: Designator=C7(C-CHIP-0805-T0.95-SM)
+Added Component: Designator=C8(C-FILM-BOX-P5.0-7.5X2.5X6.5MM-TH)
+Added Component: Designator=C9(C-CHIP-0805-T0.95-SM)
+Added Component: Designator=C10(C-CHIP-1206-T1.00-SM)
+Added Component: Designator=C11(C-CHIP-1206-T1.00-SM)
+Added Component: Designator=C12(C-CHIP-0805-T0.75-SM)
+Added Component: Designator=C13(C-CHIP-0805-T0.95-SM)
+Added Component: Designator=C14(C-CHIP-0805-T0.95-SM)
+Added Component: Designator=C17(C-ELEC-TAN-B-3528-YL-SM)
+Added Component: Designator=CN1(2EDGR-P5.08-3P-TH)
+Added Component: Designator=CN2(2EDGR-P5.08-5P-TH)
+Added Component: Designator=CN3(XH1X4M-P2.54-TH)
+Added Component: Designator=CN4(XH1X6M-P2.54-TH)
+Added Component: Designator=D1(SMA-J-(DO-214AC)-SM)
+Added Component: Designator=D2(TVS-BI-SMAJ-CA-SM)
+Added Component: Designator=D3(MINI-MELF-(DO-213AA)-RD-SM)
+Added Component: Designator=D4(TVS-BI-SMAJ-CA-SM)
+Added Component: Designator=D5(TVS-BI-SMAJ-CA-SM)
+Added Component: Designator=F1(FUSE-CHIP-1812-SM)
+Added Component: Designator=F2(FUSE-CHIP-1812-SM)
+Added Component: Designator=IC1(SOT95P282X145-5N)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/ME6211C33M5G/Microne/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Microne"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "ME6211C33M5G"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/ME6211C33M5G/Microne/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=J1(JP1X3M-P2.54-TH)
+Added Component: Designator=L1(WE-XHMI_6060)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "{'manufacturer': u'W\xfcrth Elektronik'}"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "74439346100"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=LD1(LED-CHIP-0805-GR-SM)
+Added Component: Designator=LED_RED(LED-CHIP-0805-RD-SM)
+Added Component: Designator=PICO_2W(PICO_2WPCB)
+Added Component: Designator=POW_5V(LED-CHIP-0805-RD-SM)
+Added Component: Designator=POW(LED-CHIP-0805-RD-SM)
+Added Component: Designator=Q1(TO252)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/AOD4185/Alpha+%2526+Omega+Semiconductor+Inc./view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Alpha &"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "AOD4185"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "TO-252 Alpha &amp; Omega Semiconductor"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/AOD4185/Alpha+%2526+Omega+Semiconductor+Inc./view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=Q2(SOT23-3-(TO-236AB)-SM)
+Added Component: Designator=Q3(SOT23-3-(TO-236AB)-SM)
+Added Component: Designator=R1(R-CHIP-0805-SM)
+Added Component: Designator=R2(R-CHIP-0805-SM)
+Added Component: Designator=R3(R-CHIP-0805-SM)
+Added Component: Designator=R4(R-CHIP-0805-SM)
+Added Component: Designator=R5(R-CHIP-0805-SM)
+Added Component: Designator=R6(R-CHIP-0805-SM)
+Added Component: Designator=R7(R-CHIP-0805-SM)
+Added Component: Designator=R8(R-CHIP-0805-SM)
+Added Component: Designator=R9(R-CHIP-0805-SM)
+Added Component: Designator=R10(R-AXL-1W-P5.08-TH(V))
+Added Component: Designator=R11(R-CHIP-0805-SM)
+Added Component: Designator=R12(R-CHIP-0805-SM)
+Added Component: Designator=R13(R-CHIP-0805-SM)
+Added Component: Designator=R14(R-CHIP-0805-SM)
+Added Component: Designator=R15(R-CHIP-0805-SM)
+Added Component: Designator=R16(R-CHIP-0805-SM)
+Added Component: Designator=R17(R-CHIP-0805-SM)
+Added Component: Designator=R18(R-CHIP-0805-SM)
+Added Component: Designator=R19(R-CHIP-0805-SM)
+Added Component: Designator=R20(R-CHIP-0805-SM)
+Added Component: Designator=R21(R-CHIP-0805-SM)
+Added Component: Designator=RL1(RLY-SRD-SL-C-TH)
+Added Component: Designator=S1(SW-DIP-1P-BL-TH)
+Added Component: Designator=S2(SW-DIP-1P-RD-TH)
+Added Component: Designator=U1(SOP127P600X175_HS-9N)
+Added Component: Designator=U2(OPTO-SMD4-P2.54-300MIL-BK-SM)
+Added Component: Designator=U3(SOIC8-P1.27-150MIL-SM)
+Added Component: Designator=VIN(2EDGR-P5.08-2P-TH)
+Added Pin To Net: NetName=+3.3 Pin=C9-2
+Added Pin To Net: NetName=+3.3 Pin=C11-2
+Added Pin To Net: NetName=+3.3 Pin=IC1-5
+Added Pin To Net: NetName=+3.3 Pin=R19-1
+Added Pin To Net: NetName=+3.3 Pin=U3-8
+Added Net: Name=+3.3
+Added Pin To Net: NetName=+5 Pin=C2-2
+Added Pin To Net: NetName=+5 Pin=C4-1
+Added Pin To Net: NetName=+5 Pin=C5-1
+Added Pin To Net: NetName=+5 Pin=C10-2
+Added Pin To Net: NetName=+5 Pin=C12-2
+Added Pin To Net: NetName=+5 Pin=C14-2
+Added Pin To Net: NetName=+5 Pin=C17-1
+Added Pin To Net: NetName=+5 Pin=CN4-1
+Added Pin To Net: NetName=+5 Pin=D3-2
+Added Pin To Net: NetName=+5 Pin=IC1-1
+Added Pin To Net: NetName=+5 Pin=IC1-3
+Added Pin To Net: NetName=+5 Pin=J1-3
+Added Pin To Net: NetName=+5 Pin=L1-2
+Added Pin To Net: NetName=+5 Pin=PICO_2W-40
+Added Pin To Net: NetName=+5 Pin=POW_5V-1
+Added Pin To Net: NetName=+5 Pin=R1-2
+Added Pin To Net: NetName=+5 Pin=R11-2
+Added Pin To Net: NetName=+5 Pin=R15-2
+Added Pin To Net: NetName=+5 Pin=RL1-1
+Added Pin To Net: NetName=+5 Pin=S1-2
+Added Pin To Net: NetName=+5 Pin=U2-4
+Added Net: Name=+5
+Added Pin To Net: NetName=A Pin=CN2-1
+Added Pin To Net: NetName=A Pin=D4-1
+Added Pin To Net: NetName=A Pin=R18-1
+Added Pin To Net: NetName=A Pin=R19-2
+Added Pin To Net: NetName=A Pin=U3-6
+Added Net: Name=A
+Added Pin To Net: NetName=B Pin=CN2-2
+Added Pin To Net: NetName=B Pin=D5-1
+Added Pin To Net: NetName=B Pin=R17-2
+Added Pin To Net: NetName=B Pin=S2-2
+Added Pin To Net: NetName=B Pin=U3-7
+Added Net: Name=B
+Added Pin To Net: NetName=GND Pin=C2-1
+Added Pin To Net: NetName=GND Pin=C3-2
+Added Pin To Net: NetName=GND Pin=C4-2
+Added Pin To Net: NetName=GND Pin=C5-2
+Added Pin To Net: NetName=GND Pin=C6-1
+Added Pin To Net: NetName=GND Pin=C7-1
+Added Pin To Net: NetName=GND Pin=C9-1
+Added Pin To Net: NetName=GND Pin=C10-1
+Added Pin To Net: NetName=GND Pin=C11-1
+Added Pin To Net: NetName=GND Pin=C12-1
+Added Pin To Net: NetName=GND Pin=C13-1
+Added Pin To Net: NetName=GND Pin=C14-1
+Added Pin To Net: NetName=GND Pin=C17-2
+Added Pin To Net: NetName=GND Pin=CN2-3
+Added Pin To Net: NetName=GND Pin=CN2-5
+Added Pin To Net: NetName=GND Pin=CN3-4
+Added Pin To Net: NetName=GND Pin=CN4-2
+Added Pin To Net: NetName=GND Pin=D1-1
+Added Pin To Net: NetName=GND Pin=D2-1
+Added Pin To Net: NetName=GND Pin=D4-2
+Added Pin To Net: NetName=GND Pin=D5-2
+Added Pin To Net: NetName=GND Pin=IC1-2
+Added Pin To Net: NetName=GND Pin=LD1-2
+Added Pin To Net: NetName=GND Pin=PICO_2W-03
+Added Pin To Net: NetName=GND Pin=PICO_2W-08
+Added Pin To Net: NetName=GND Pin=PICO_2W-13
+Added Pin To Net: NetName=GND Pin=PICO_2W-18
+Added Pin To Net: NetName=GND Pin=PICO_2W-23
+Added Pin To Net: NetName=GND Pin=PICO_2W-28
+Added Pin To Net: NetName=GND Pin=PICO_2W-33
+Added Pin To Net: NetName=GND Pin=PICO_2W-38
+Added Pin To Net: NetName=GND Pin=Q2-2
+Added Pin To Net: NetName=GND Pin=Q3-2
+Added Pin To Net: NetName=GND Pin=R4-1
+Added Pin To Net: NetName=GND Pin=R5-1
+Added Pin To Net: NetName=GND Pin=R6-1
+Added Pin To Net: NetName=GND Pin=R7-1
+Added Pin To Net: NetName=GND Pin=R8-1
+Added Pin To Net: NetName=GND Pin=R9-1
+Added Pin To Net: NetName=GND Pin=R14-1
+Added Pin To Net: NetName=GND Pin=R17-1
+Added Pin To Net: NetName=GND Pin=U1-7
+Added Pin To Net: NetName=GND Pin=U1-9
+Added Pin To Net: NetName=GND Pin=U2-2
+Added Pin To Net: NetName=GND Pin=U3-5
+Added Pin To Net: NetName=GND Pin=VIN-1
+Added Net: Name=GND
+Added Pin To Net: NetName=GPIO_INIT Pin=CN4-5
+Added Pin To Net: NetName=GPIO_INIT Pin=PICO_2W-24
+Added Net: Name=GPIO_INIT
+Added Pin To Net: NetName=GPIO_RST Pin=CN4-6
+Added Pin To Net: NetName=GPIO_RST Pin=PICO_2W-25
+Added Net: Name=GPIO_RST
+Added Pin To Net: NetName=NetC1_1 Pin=C1-1
+Added Pin To Net: NetName=NetC1_1 Pin=D1-2
+Added Pin To Net: NetName=NetC1_1 Pin=L1-1
+Added Pin To Net: NetName=NetC1_1 Pin=U1-8
+Added Net: Name=NetC1_1
+Added Pin To Net: NetName=NetC1_2 Pin=C1-2
+Added Pin To Net: NetName=NetC1_2 Pin=U1-1
+Added Net: Name=NetC1_2
+Added Pin To Net: NetName=NetC7_2 Pin=C7-2
+Added Pin To Net: NetName=NetC7_2 Pin=U1-6
+Added Net: Name=NetC7_2
+Added Pin To Net: NetName=NetC8_1 Pin=C8-1
+Added Pin To Net: NetName=NetC8_1 Pin=CN1-3
+Added Pin To Net: NetName=NetC8_1 Pin=RL1-NO1
+Added Net: Name=NetC8_1
+Added Pin To Net: NetName=NetC8_2 Pin=C8-2
+Added Pin To Net: NetName=NetC8_2 Pin=R10-1
+Added Net: Name=NetC8_2
+Added Pin To Net: NetName=NetC13_2 Pin=C13-2
+Added Pin To Net: NetName=NetC13_2 Pin=CN3-3
+Added Pin To Net: NetName=NetC13_2 Pin=PICO_2W-36
+Added Pin To Net: NetName=NetC13_2 Pin=R20-2
+Added Pin To Net: NetName=NetC13_2 Pin=R21-2
+Added Net: Name=NetC13_2
+Added Pin To Net: NetName=NetCN1_1 Pin=CN1-1
+Added Pin To Net: NetName=NetCN1_1 Pin=R10-2
+Added Pin To Net: NetName=NetCN1_1 Pin=RL1-COM1
+Added Net: Name=NetCN1_1
+Added Pin To Net: NetName=NetCN1_2 Pin=CN1-2
+Added Pin To Net: NetName=NetCN1_2 Pin=RL1-NC1
+Added Net: Name=NetCN1_2
+Added Pin To Net: NetName=NetCN2_4 Pin=CN2-4
+Added Pin To Net: NetName=NetCN2_4 Pin=F2-1
+Added Net: Name=NetCN2_4
+Added Pin To Net: NetName=NetD2_2 Pin=D2-2
+Added Pin To Net: NetName=NetD2_2 Pin=F1-2
+Added Pin To Net: NetName=NetD2_2 Pin=Q1-2
+Added Pin To Net: NetName=NetD2_2 Pin=R2-2
+Added Net: Name=NetD2_2
+Added Pin To Net: NetName=NetD3_1 Pin=D3-1
+Added Pin To Net: NetName=NetD3_1 Pin=LED_RED-2
+Added Pin To Net: NetName=NetD3_1 Pin=Q2-3
+Added Pin To Net: NetName=NetD3_1 Pin=RL1-2
+Added Net: Name=NetD3_1
+Added Pin To Net: NetName=NetF1_1 Pin=F1-1
+Added Pin To Net: NetName=NetF1_1 Pin=VIN-2
+Added Net: Name=NetF1_1
+Added Pin To Net: NetName=NetF2_2 Pin=F2-2
+Added Pin To Net: NetName=NetF2_2 Pin=J1-2
+Added Net: Name=NetF2_2
+Added Pin To Net: NetName=NetLD1_1 Pin=LD1-1
+Added Pin To Net: NetName=NetLD1_1 Pin=Q3-3
+Added Pin To Net: NetName=NetLD1_1 Pin=R15-1
+Added Net: Name=NetLD1_1
+Added Pin To Net: NetName=NetLED_RED_1 Pin=LED_RED-1
+Added Pin To Net: NetName=NetLED_RED_1 Pin=R11-1
+Added Net: Name=NetLED_RED_1
+Added Pin To Net: NetName=NetPICO_2W_11 Pin=PICO_2W-11
+Added Pin To Net: NetName=NetPICO_2W_11 Pin=U3-4
+Added Net: Name=NetPICO_2W_11
+Added Pin To Net: NetName=NetPICO_2W_12 Pin=PICO_2W-12
+Added Pin To Net: NetName=NetPICO_2W_12 Pin=U3-1
+Added Net: Name=NetPICO_2W_12
+Added Pin To Net: NetName=NetPICO_2W_14 Pin=PICO_2W-14
+Added Pin To Net: NetName=NetPICO_2W_14 Pin=U3-2
+Added Pin To Net: NetName=NetPICO_2W_14 Pin=U3-3
+Added Net: Name=NetPICO_2W_14
+Added Pin To Net: NetName=NetPICO_2W_15 Pin=PICO_2W-15
+Added Pin To Net: NetName=NetPICO_2W_15 Pin=R12-1
+Added Net: Name=NetPICO_2W_15
+Added Pin To Net: NetName=NetPOW_2 Pin=POW-2
+Added Pin To Net: NetName=NetPOW_2 Pin=R5-2
+Added Net: Name=NetPOW_2
+Added Pin To Net: NetName=NetPOW_5V_2 Pin=POW_5V-2
+Added Pin To Net: NetName=NetPOW_5V_2 Pin=R4-2
+Added Net: Name=NetPOW_5V_2
+Added Pin To Net: NetName=NetQ1_1 Pin=Q1-1
+Added Pin To Net: NetName=NetQ1_1 Pin=R2-1
+Added Pin To Net: NetName=NetQ1_1 Pin=R6-2
+Added Net: Name=NetQ1_1
+Added Pin To Net: NetName=NetQ2_1 Pin=Q2-1
+Added Pin To Net: NetName=NetQ2_1 Pin=R13-2
+Added Pin To Net: NetName=NetQ2_1 Pin=R14-2
+Added Net: Name=NetQ2_1
+Added Pin To Net: NetName=NetQ3_1 Pin=Q3-1
+Added Pin To Net: NetName=NetQ3_1 Pin=R16-2
+Added Net: Name=NetQ3_1
+Added Pin To Net: NetName=NetR1_1 Pin=R1-1
+Added Pin To Net: NetName=NetR1_1 Pin=R7-2
+Added Pin To Net: NetName=NetR1_1 Pin=U1-5
+Added Net: Name=NetR1_1
+Added Pin To Net: NetName=NetR3_1 Pin=R3-1
+Added Pin To Net: NetName=NetR3_1 Pin=R9-2
+Added Pin To Net: NetName=NetR3_1 Pin=U1-3
+Added Net: Name=NetR3_1
+Added Pin To Net: NetName=NetR8_2 Pin=R8-2
+Added Pin To Net: NetName=NetR8_2 Pin=U1-4
+Added Net: Name=NetR8_2
+Added Pin To Net: NetName=NetR12_2 Pin=R12-2
+Added Pin To Net: NetName=NetR12_2 Pin=U2-1
+Added Net: Name=NetR12_2
+Added Pin To Net: NetName=NetR13_1 Pin=R13-1
+Added Pin To Net: NetName=NetR13_1 Pin=R16-1
+Added Pin To Net: NetName=NetR13_1 Pin=S1-1
+Added Pin To Net: NetName=NetR13_1 Pin=U2-3
+Added Net: Name=NetR13_1
+Added Pin To Net: NetName=NetR18_2 Pin=R18-2
+Added Pin To Net: NetName=NetR18_2 Pin=S2-1
+Added Net: Name=NetR18_2
+Added Pin To Net: NetName=SCL Pin=CN3-1
+Added Pin To Net: NetName=SCL Pin=PICO_2W-10
+Added Pin To Net: NetName=SCL Pin=R21-1
+Added Net: Name=SCL
+Added Pin To Net: NetName=SDA Pin=CN3-2
+Added Pin To Net: NetName=SDA Pin=PICO_2W-09
+Added Pin To Net: NetName=SDA Pin=R20-1
+Added Net: Name=SDA
+Added Pin To Net: NetName=UART_RX Pin=CN4-4
+Added Pin To Net: NetName=UART_RX Pin=PICO_2W-22
+Added Net: Name=UART_RX
+Added Pin To Net: NetName=UART_TX Pin=CN4-3
+Added Pin To Net: NetName=UART_TX Pin=PICO_2W-21
+Added Net: Name=UART_TX
+Added Pin To Net: NetName=VCC Pin=C3-1
+Added Pin To Net: NetName=VCC Pin=C6-2
+Added Pin To Net: NetName=VCC Pin=J1-1
+Added Pin To Net: NetName=VCC Pin=POW-1
+Added Pin To Net: NetName=VCC Pin=Q1-3
+Added Pin To Net: NetName=VCC Pin=R3-2
+Added Pin To Net: NetName=VCC Pin=U1-2
+Added Net: Name=VCC
+Added Class: Name=Designator
+Added Room: Name=Designator
+Added Room: Name=Designator
+Added Room: Name=Designator
+Added Room: Name=Designator

@@ -1,0 +1,5 @@
+Removed Pin From Net: NetName=GPIO_RST Pin=PICO_2W-29
+Added Pin To Net: NetName=GPIO_RST Pin=PICO_2W-26
+Added Room: Name=Designator
+Added Room: Name=Designator
+Added Room: Name=Designator
