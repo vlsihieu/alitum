@@ -1,0 +1,144 @@
+Added Component: Designator=C1(C-ELEC-ALU-G-10.0X10.2MM-SM)
+Added Component: Designator=C2(C-CHIP-0805-T0.95-SM)
+Added Component: Designator=C3(C-CHIP-0805-T0.95-SM)
+Added Component: Designator=C4(C-CHIP-0805-T0.95-SM)
+Added Component: Designator=CN1(DC-005-5.5X2.1MM-TH)
+Added Component: Designator=CN2(XH1X4M-P2.54-TH)
+Added Component: Designator=CN3(XH1X4M-P2.54-TH)
+Added Component: Designator=D1(MINI-MELF-(DO-213AA)-RD-SM)
+Added Component: Designator=D2(MINI-MELF-(DO-213AA)-RD-SM)
+Added Component: Designator=D3(MINI-MELF-(DO-213AA)-RD-SM)
+Added Component: Designator=LD1(LED-CHIP-0805-RD-SM)
+Added Component: Designator=LD2(LED-CHIP-3528-SM)
+Added Component: Designator=LD3(LED-CHIP-3528-SM)
+Added Component: Designator=LD4(LED-CHIP-3528-SM)
+Added Component: Designator=LD5(LED-CHIP-3528-SM)
+Added Component: Designator=LD6(LED-CHIP-3528-SM)
+Added Component: Designator=LD7(LED-CHIP-3528-SM)
+Added Component: Designator=LD8(LED-CHIP-3528-SM)
+Added Component: Designator=LD9(LED-CHIP-3528-SM)
+Added Component: Designator=LD10(LED-CHIP-3528-SM)
+Added Component: Designator=LD11(LED-CHIP-3528-SM)
+Added Component: Designator=LD12(LED-CHIP-3528-SM)
+Added Component: Designator=LD13(LED-CHIP-3528-SM)
+Added Component: Designator=R1(R-CHIP-0805-SM)
+Added Component: Designator=R2(R-CHIP-0805-SM)
+Added Component: Designator=R3(R-CHIP-0805-SM)
+Added Component: Designator=R4(R-CHIP-0805-SM)
+Added Component: Designator=R5(R-CHIP-2512-SM)
+Added Component: Designator=R6(R-CHIP-2512-SM)
+Added Component: Designator=R7(R-CHIP-2512-SM)
+Added Component: Designator=R8(R-CHIP-2512-SM)
+Added Component: Designator=RV1(VR_RV09M)
+Added Component: Designator=SW1(KCD105_FP)
+Added Component: Designator=U1(DIP8-P2.54-300MIL-TH)
+Added Pin To Net: NetName=+12_LED Pin=CN3-3
+Added Pin To Net: NetName=+12_LED Pin=CN3-4
+Added Pin To Net: NetName=+12_LED Pin=R5-1
+Added Pin To Net: NetName=+12_LED Pin=R6-1
+Added Pin To Net: NetName=+12_LED Pin=R7-1
+Added Pin To Net: NetName=+12_LED Pin=R8-1
+Added Net: Name=+12_LED
+Added Pin To Net: NetName=+12 Pin=C1-1
+Added Pin To Net: NetName=+12 Pin=C2-1
+Added Pin To Net: NetName=+12 Pin=CN2-1
+Added Pin To Net: NetName=+12 Pin=CN2-2
+Added Pin To Net: NetName=+12 Pin=LD1-1
+Added Pin To Net: NetName=+12 Pin=R2-2
+Added Pin To Net: NetName=+12 Pin=SW1-2
+Added Pin To Net: NetName=+12 Pin=U1-4
+Added Pin To Net: NetName=+12 Pin=U1-8
+Added Net: Name=+12
+Added Pin To Net: NetName=GND Pin=C1-2
+Added Pin To Net: NetName=GND Pin=C2-2
+Added Pin To Net: NetName=GND Pin=C3-1
+Added Pin To Net: NetName=GND Pin=C4-1
+Added Pin To Net: NetName=GND Pin=CN1-2
+Added Pin To Net: NetName=GND Pin=CN1-3
+Added Pin To Net: NetName=GND Pin=R1-1
+Added Pin To Net: NetName=GND Pin=R4-1
+Added Pin To Net: NetName=GND Pin=U1-1
+Added Net: Name=GND
+Added Pin To Net: NetName=NetC3_2 Pin=C3-2
+Added Pin To Net: NetName=NetC3_2 Pin=U1-5
+Added Net: Name=NetC3_2
+Added Pin To Net: NetName=NetC4_2 Pin=C4-2
+Added Pin To Net: NetName=NetC4_2 Pin=U1-2
+Added Pin To Net: NetName=NetC4_2 Pin=U1-6
+Added Net: Name=NetC4_2
+Added Pin To Net: NetName=NetCN1_1 Pin=CN1-1
+Added Pin To Net: NetName=NetCN1_1 Pin=SW1-1
+Added Net: Name=NetCN1_1
+Added Pin To Net: NetName=NetCN2_3 Pin=CN2-3
+Added Pin To Net: NetName=NetCN2_3 Pin=CN2-4
+Added Net: Name=NetCN2_3
+Added Pin To Net: NetName=NetCN3_1 Pin=CN3-1
+Added Pin To Net: NetName=NetCN3_1 Pin=LD7-2
+Added Pin To Net: NetName=NetCN3_1 Pin=LD10-2
+Added Pin To Net: NetName=NetCN3_1 Pin=LD13-2
+Added Net: Name=NetCN3_1
+Added Pin To Net: NetName=NetCN3_2 Pin=CN3-2
+Added Pin To Net: NetName=NetCN3_2 Pin=LD4-2
+Added Net: Name=NetCN3_2
+Added Pin To Net: NetName=NetD1_1 Pin=D1-1
+Added Pin To Net: NetName=NetD1_1 Pin=R3-2
+Added Pin To Net: NetName=NetD1_1 Pin=R4-2
+Added Net: Name=NetD1_1
+Added Pin To Net: NetName=NetD1_2 Pin=D1-2
+Added Pin To Net: NetName=NetD1_2 Pin=R3-1
+Added Pin To Net: NetName=NetD1_2 Pin=U1-3
+Added Net: Name=NetD1_2
+Added Pin To Net: NetName=NetD2_1 Pin=D2-1
+Added Pin To Net: NetName=NetD2_1 Pin=D3-2
+Added Pin To Net: NetName=NetD2_1 Pin=R2-1
+Added Pin To Net: NetName=NetD2_1 Pin=U1-7
+Added Net: Name=NetD2_1
+Added Pin To Net: NetName=NetD2_2 Pin=D2-2
+Added Pin To Net: NetName=NetD2_2 Pin=RV1-3
+Added Net: Name=NetD2_2
+Added Pin To Net: NetName=NetD3_1 Pin=D3-1
+Added Pin To Net: NetName=NetD3_1 Pin=RV1-1
+Added Net: Name=NetD3_1
+Added Pin To Net: NetName=NetLD1_2 Pin=LD1-2
+Added Pin To Net: NetName=NetLD1_2 Pin=R1-2
+Added Net: Name=NetLD1_2
+Added Pin To Net: NetName=NetLD2_1 Pin=LD2-1
+Added Pin To Net: NetName=NetLD2_1 Pin=R5-2
+Added Net: Name=NetLD2_1
+Added Pin To Net: NetName=NetLD2_2 Pin=LD2-2
+Added Pin To Net: NetName=NetLD2_2 Pin=LD3-1
+Added Net: Name=NetLD2_2
+Added Pin To Net: NetName=NetLD3_2 Pin=LD3-2
+Added Pin To Net: NetName=NetLD3_2 Pin=LD4-1
+Added Net: Name=NetLD3_2
+Added Pin To Net: NetName=NetLD5_1 Pin=LD5-1
+Added Pin To Net: NetName=NetLD5_1 Pin=R6-2
+Added Net: Name=NetLD5_1
+Added Pin To Net: NetName=NetLD5_2 Pin=LD5-2
+Added Pin To Net: NetName=NetLD5_2 Pin=LD6-1
+Added Net: Name=NetLD5_2
+Added Pin To Net: NetName=NetLD6_2 Pin=LD6-2
+Added Pin To Net: NetName=NetLD6_2 Pin=LD7-1
+Added Net: Name=NetLD6_2
+Added Pin To Net: NetName=NetLD8_1 Pin=LD8-1
+Added Pin To Net: NetName=NetLD8_1 Pin=R7-2
+Added Net: Name=NetLD8_1
+Added Pin To Net: NetName=NetLD8_2 Pin=LD8-2
+Added Pin To Net: NetName=NetLD8_2 Pin=LD9-1
+Added Net: Name=NetLD8_2
+Added Pin To Net: NetName=NetLD9_2 Pin=LD9-2
+Added Pin To Net: NetName=NetLD9_2 Pin=LD10-1
+Added Net: Name=NetLD9_2
+Added Pin To Net: NetName=NetLD11_1 Pin=LD11-1
+Added Pin To Net: NetName=NetLD11_1 Pin=R8-2
+Added Net: Name=NetLD11_1
+Added Pin To Net: NetName=NetLD11_2 Pin=LD11-2
+Added Pin To Net: NetName=NetLD11_2 Pin=LD12-1
+Added Net: Name=NetLD11_2
+Added Pin To Net: NetName=NetLD12_2 Pin=LD12-2
+Added Pin To Net: NetName=NetLD12_2 Pin=LD13-1
+Added Net: Name=NetLD12_2
+Added Class: Name=DIMER
+Added Class: Name=LED_ARRAY
+Added Room: Name=DIMER
+Added Room: Name=LED_ARRAY
