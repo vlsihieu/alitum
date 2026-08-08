@@ -1,0 +1,81 @@
+Altium Designer Pick and Place Locations,,,,,,,
+C:\Users\tranm\Desktop\PICO RS485\Pick Place for PCB_pico.csv,,,,,,,
+,,,,,,,
+========================================================================================================================,,,,,,,
+File Design Information:,,,,,,,
+,,,,,,,
+Date:       28/07/26,,,,,,,
+Time:       22:02,,,,,,,
+Revision:   Not in VersionControl,,,,,,,
+Variant:    No variations,,,,,,,
+Units used: mil,,,,,,,
+,,,,,,,
+Designator,Comment,Layer,Footprint,Center-X(mil),Center-Y(mil),Rotation,Description
+P3,PAD_CIR,TopLayer,PCBComponent_1_-_duplicate,6403,4800,0,5.5mm/3.2mm
+R13,470R,TopLayer,R-CHIP-0805-SM,5775,2611,0,Chip Resistors - Surface Mount
+JP2,JP 1x6 2.54,TopLayer,JP_1x6_DT,4518,3570,0,C?m
+JP1,JP 1x4 2.54,TopLayer,JP_1x4_DT,4429,3920,0,C?m
+C8,22uF,TopLayer,C-CHIP-1206-T1.00-SM,6348,2422,0,Chip Capacitors - Surface Mount
+P4,PAD_CIR,TopLayer,PCBComponent_1_-_duplicate,6424,1208,0,5.5mm/3.2mm
+P1,PAD_CIR,TopLayer,PCBComponent_1_-_duplicate,4558.121,1797.986,0,5.5mm/3.2mm
+CX1,0.1uF,TopLayer,C-FILM-BOX-P10.0-13.0X4.0X9.0MM-TH,5421,1572,180,Suppression Capacitors - Through Hole
+PICO_2W,PICO,TopLayer,PICO_2WPCB,4575,2286,180,PICO_2W
+,,,,,,,
+U3,MAX3485-SM,TopLayer,SOIC8-P1.27-150MIL-SM,4400,4250,90,"3.3V-Powered, 10Mbps and Slew-Rate-Limited True RS-485/RS-422 Transceivers - Surface Mount"
+U2,PC817-SM,TopLayer,OPTO-SMD4-P2.54-300MIL-BK-SM,6125,2825,270,Transistor Output Optocoupler - Through Hole
+U1,LMR14030,TopLayer,SOP127P600X175_HS-9N,5550,3875,270,"40V 3.5A Step-Down DC/DC Converter, Adjustable Output, 200kHz-2.5MHz, SOIC-8 EP, Texas Instruments, Original New"
+S2,SW-DIP-1P-TH,TopLayer,SW-DIP-1P-RD-TH,4375,4525,180,DIP Switches / SIP Switches DIP Switch 1 Position - Through Hole
+S1,SW-DIP-1P-TH,TopLayer,SW-DIP-1P-BL-TH,5475,2775,90,DIP Switches / SIP Switches DIP Switch 1 Position - Through Hole
+RL1,RLY-SRD-05VDC-SL-C-TH,TopLayer,RLY-SRD-SL-C-TH,6085,2013.37,270,5V 10A Power Relay - Through Hole
+R21,10k,TopLayer,R-CHIP-0805-SM,4249.567,3762,180,Chip Resistors - Surface Mount
+R20,10k,TopLayer,R-CHIP-0805-SM,4425,3762,0,Chip Resistors - Surface Mount
+R19,4.7k,TopLayer,R-CHIP-0805-SM,4775,4525,90,Chip Resistors - Surface Mount
+R18,120R,TopLayer,R-CHIP-0805-SM,4650,4525,270,Chip Resistors - Surface Mount
+R17,4.7k,TopLayer,R-CHIP-0805-SM,4213,4854.433,270,Chip Resistors - Surface Mount
+R16,1k,TopLayer,R-CHIP-0805-SM,5611,2485,270,Chip Resistors - Surface Mount
+R15,330R,TopLayer,R-CHIP-0805-SM,5407.964,2474.793,90,Chip Resistors - Surface Mount
+R14,10k,TopLayer,R-CHIP-0805-SM,5950,2575,90,Chip Resistors - Surface Mount
+R12,470R,TopLayer,R-CHIP-0805-SM,5800,2839.567,90,Chip Resistors - Surface Mount
+R11,10k,TopLayer,R-CHIP-0805-SM,6500,2850,90,Chip Resistors - Surface Mount
+R10,100R/1W,TopLayer,R-AXL-1W-P5.08-TH(V),5380,1826,0,Axial Resistors - Through Hole
+R9,46.4k/1%,TopLayer,R-CHIP-0805-SM,5275.35,3793.611,90,Chip Resistors - Surface Mount
+R8,49.9k/1%,TopLayer,R-CHIP-0805-SM,5393,4129,0,Chip Resistors - Surface Mount
+R7,56.2k/1%,TopLayer,R-CHIP-0805-SM,5446,3485,0,Chip Resistors - Surface Mount
+R6,1k/0805/50V,TopLayer,R-CHIP-0805-SM,6300,4200,180,Chip Resistors - Surface Mount
+R5,22k,TopLayer,R-CHIP-0805-SM,6425,3975,270,Chip Resistors - Surface Mount
+R4,10k,TopLayer,R-CHIP-0805-SM,5275.35,3593.611,270,Chip Resistors - Surface Mount
+R3,274k/1%,TopLayer,R-CHIP-0805-SM,5275,3985.433,90,Chip Resistors - Surface Mount
+R2,100k/0805/50V,TopLayer,R-CHIP-0805-SM,6125,4200,180,Chip Resistors - Surface Mount
+R1,100k1%,TopLayer,R-CHIP-0805-SM,5612,3484,0,Chip Resistors - Surface Mount
+Q3,S8050(J3Y)-SM,TopLayer,SOT23-3-(TO-236AB)-SM,5575,2325,270,0.5A 25V NPN General Purpose Transistors - Surface Mount
+Q2,2N3904(1AM)-SM,TopLayer,SOT23-3-(TO-236AB)-SM,6127.756,2575,0,NPN General Purpose Transistors 0.2A 40V - Surface Mount
+Q1,AOD4185,TopLayer,TO252,6175,3920.276,180,"P-Channel 40V 40A (Tc) 2.5W (Ta), 62.5W (Tc) Surface Mount TO-252, (D-Pak)"
+POWER,LED-CHIP-SM,TopLayer,LED-CHIP-0805-RD-SM,6425,3725,90,Chip LED - Surface Mount
+POWER_5V,LED-CHIP-SM,TopLayer,LED-CHIP-0805-RD-SM,5275,3375,90,Chip LED - Surface Mount
+LED_RED,LED-CHIP-SM,TopLayer,LED-CHIP-0805-RD-SM,6300,2585.433,270,Chip LED - Surface Mount
+LD1,LED-CHIP-SM,TopLayer,LED-CHIP-0805-GR-SM,5407.964,2289.36,90,Chip LED - Surface Mount
+L1,WE-XHMI_6060 / 10uH,TopLayer,WE-XHMI_6060,6200,3400,0,
+JPOW,JP1X3-P2.54-TH,TopLayer,JP1X3M-P2.54-TH,4990,4476,270,Pin Header Single Row 2.54MM 3P - Through Hole
+IC1,ME6211C33M5G,TopLayer,SOT95P282X145-5N,4825,4150,180,
+F2,63V/1A,TopLayer,FUSE-CHIP-1812-SM,5225,4475,270,Chip Fuses - Surface Mount
+F1,63V/1.5A,TopLayer,FUSE-CHIP-1812-SM,6125,4425,270,Chip Fuses - Surface Mount
+D5,SMAJ-CA-SM,TopLayer,TVS-BI-SMAJ-CA-SM,4577,4830,90,ESD Suppressors/TVS Diodes Bi-Dir (SMAJ Series) - Surface Mount
+D4,SMAJ-CA-SM,TopLayer,TVS-BI-SMAJ-CA-SM,4404,4831.74,90,ESD Suppressors/TVS Diodes Bi-Dir (SMAJ Series) - Surface Mount
+D3,1N4148(LL4148)-SM,TopLayer,MINI-MELF-(DO-213AA)-RD-SM,6500,2625.128,270,Fast Switching Diode - Surface Mount
+D2,SMAJ-CA-SM/SMAJ43A,TopLayer,TVS-BI-SMAJ-CA-SM,6325,4425,270,ESD Suppressors/TVS Diodes Bi-Dir (SMAJ Series) - Surface Mount
+D1,1N5824(SS54)-SM,TopLayer,SMA-J-(DO-214AC)-SM,5875,3875,270,5.0A Schottky Barrier Rectifiers - Surface Mount
+RS485,2EDGR-P5.08-5P-TH,TopLayer,2EDGR-P5.08-5P-TH,5200,4850,0,Connector 2EDGR-5.08 5P - Through Hole
+OUT_RELAY,2EDGR-P5.08-3P-TH,TopLayer,2EDGR-P5.08-3P-TH,5800,1325,180,Connector 2EDGR-5.08 3P - Through Hole
+C14,100nF,TopLayer,C-CHIP-0805-T0.95-SM,4609,3763,0,Chip Capacitors - Surface Mount
+C13,100nF,TopLayer,C-CHIP-0805-T0.95-SM,4204,4143,270,Chip Capacitors - Surface Mount
+C12,100nF,TopLayer,C-CHIP-0805-T0.75-SM,4825,4300,0,Chip Capacitors - Surface Mount
+C11,22uF/1206,TopLayer,C-CHIP-1206-T1.00-SM,4650,4175,270,Chip Capacitors - Surface Mount
+C10,22uF/1206,TopLayer,C-CHIP-1206-T1.00-SM,5000,4175,270,Chip Capacitors - Surface Mount
+C9,100nF,TopLayer,C-CHIP-0805-T0.95-SM,4200,4300,90,Chip Capacitors - Surface Mount
+C7,20nF/50V,TopLayer,C-CHIP-0805-T0.95-SM,5560.433,3625,180,Chip Capacitors - Surface Mount
+C6,100nF/50V,TopLayer,C-CHIP-0805-T0.95-SM,5750,3950,90,Chip Capacitors - Surface Mount
+C5,10V/220uF,TopLayer,C-ELEC-ALU-D-6.3X5.4MM-SM,5850,3200,270,Aluminum Electrolytic Capacitors - Surface Mount
+C4,10V/220uF,TopLayer,C-ELEC-ALU-D-6.3X5.4MM-SM,5525,3200,270,Aluminum Electrolytic Capacitors - Surface Mount
+C3,50V/220uF,TopLayer,C-ELEC-ALU-G-10.0X10.2MM-SM,5650,4425,180,Aluminum Electrolytic Capacitors - Surface Mount
+C2,100nF/25V,TopLayer,C-CHIP-0805-T0.95-SM,5841.929,3482.996,180,Chip Capacitors - Surface Mount
+C1,100nF/50V,TopLayer,C-CHIP-0805-T0.95-SM,5750,4125,180,Chip Capacitors - Surface Mount

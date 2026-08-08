@@ -1,0 +1,6 @@
+Added Pin To Net: NetName=NetPICO_2W_34 Pin=PICO_2W-34
+Added Pin To Net: NetName=NetPICO_2W_34 Pin=R12-1
+Added Net: Name=NetPICO_2W_34
+Change Room Name: Old Name=Designator_5 New Name=Designator
+Added Room: Name=Designator
+Added Room: Name=Designator

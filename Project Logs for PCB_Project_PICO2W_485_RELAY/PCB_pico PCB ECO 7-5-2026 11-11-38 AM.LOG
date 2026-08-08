@@ -1,0 +1,26 @@
+Removed Pin From Net: NetName=SDA Pin=PICO_2W-09
+Removed Pin From Net: NetName=SCL Pin=PICO_2W-10
+Removed Pin From Net: NetName=GPIO_INIT Pin=PICO_2W-24
+Removed Pin From Net: NetName=GPIO_RST Pin=PICO_2W-25
+Added Component: Designator=CX1(C-FILM-BOX-P10.0-13.0X4.0X9.0MM-TH)
+Added Pin To Net: NetName=SDA Pin=PICO_2W-24
+Added Pin To Net: NetName=SCL Pin=PICO_2W-25
+Added Pin To Net: NetName=GPIO_INIT Pin=PICO_2W-27
+Added Pin To Net: NetName=GPIO_RST Pin=PICO_2W-29
+Added Pin To Net: NetName=NetCN1_3 Pin=CN1-3
+Added Pin To Net: NetName=NetCN1_3 Pin=CX1-1
+Added Pin To Net: NetName=NetCN1_3 Pin=RL1-NO1
+Added Net: Name=NetCN1_3
+Added Pin To Net: NetName=NetCX1_2 Pin=CX1-2
+Added Pin To Net: NetName=NetCX1_2 Pin=R10-1
+Added Net: Name=NetCX1_2
+Added Pin To Net: NetName=NetPICO_2W_17 Pin=PICO_2W-17
+Added Pin To Net: NetName=NetPICO_2W_17 Pin=U3-2
+Added Pin To Net: NetName=NetPICO_2W_17 Pin=U3-3
+Added Net: Name=NetPICO_2W_17
+Added Pin To Net: NetName=NetPICO_2W_19 Pin=PICO_2W-19
+Added Pin To Net: NetName=NetPICO_2W_19 Pin=R12-1
+Added Net: Name=NetPICO_2W_19
+Change Room Name: Old Name=Designator_3 New Name=Designator
+Added Room: Name=Designator
+Added Room: Name=Designator

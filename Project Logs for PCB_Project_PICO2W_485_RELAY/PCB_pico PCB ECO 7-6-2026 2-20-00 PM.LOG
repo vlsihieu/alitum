@@ -1,0 +1,9 @@
+Change Component Designator: OldDesignator=HEADER-4PIN NewDesignator=CN3
+Change Component Designator: OldDesignator=HEADER-6PIN NewDesignator=CN4
+Change Component Designator: OldDesignator=POW NewDesignator=JPOW
+Added Component: Designator=C8(C-CHIP-1206-T1.00-SM)
+Added Pin To Net: NetName=GND Pin=C8-1
+Added Pin To Net: NetName=+5 Pin=C8-2
+Change Room Name: Old Name=Designator_3 New Name=Designator
+Added Room: Name=Designator
+Added Room: Name=Designator
