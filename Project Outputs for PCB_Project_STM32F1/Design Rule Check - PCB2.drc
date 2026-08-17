@@ -1,0 +1,565 @@
+Protel Design System Design Rule Check
+PCB File : G:\dp_project\dp_project\01.Altium_Project\12_STM32f1_24V_ULN\PCB_Project_STM32F1\PCB2.PcbDoc
+Date     : 8/17/2026
+Time     : 8:26:45 PM
+
+ERROR : More than 500 violations detected, DRC was stopped
+
+Processing Rule : Clearance Constraint (Gap=0.4mm) (All),(All)
+   Violation between Clearance Constraint: (0.232mm < 0.4mm) Between Arc (640.922mm,199.64mm) on Top Layer And Track (635.915mm,199.275mm)(640.601mm,199.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.381mm < 0.4mm) Between Arc (640.922mm,199.64mm) on Top Layer And Track (635.915mm,200.275mm)(641.049mm,200.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.232mm < 0.4mm) Between Arc (640.922mm,199.64mm) on Top Layer And Track (640.601mm,199.275mm)(644.265mm,195.611mm) on Top Layer 
+   Violation between Clearance Constraint: (0.285mm < 0.4mm) Between Arc (640.922mm,199.64mm) on Top Layer And Track (641.049mm,200.275mm)(643.712mm,197.612mm) on Top Layer 
+   Violation between Clearance Constraint: (0.32mm < 0.4mm) Between Pad C21-2(566.079mm,165.024mm) on Top Layer And Track (566.231mm,163.565mm)(566.395mm,163.728mm) on Top Layer 
+   Violation between Clearance Constraint: (0.32mm < 0.4mm) Between Pad C21-2(566.079mm,165.024mm) on Top Layer And Track (566.395mm,163.728mm)(567.63mm,163.728mm) on Top Layer 
+   Violation between Clearance Constraint: (0.36mm < 0.4mm) Between Pad CN1-(568.73mm,157.226mm) on Multi-Layer And Pad CN1-A1B12(568.419mm,158.641mm) on Top Layer 
+   Violation between Clearance Constraint: (0.386mm < 0.4mm) Between Pad CN1-(568.73mm,157.226mm) on Multi-Layer And Pad CN1-A4B9(569.219mm,158.641mm) on Top Layer 
+   Violation between Clearance Constraint: (0.36mm < 0.4mm) Between Pad CN1-(574.51mm,157.226mm) on Multi-Layer And Pad CN1-B1A12(574.82mm,158.641mm) on Top Layer 
+   Violation between Clearance Constraint: (0.386mm < 0.4mm) Between Pad CN1-(574.51mm,157.226mm) on Multi-Layer And Pad CN1-B4A9(574.019mm,158.641mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad CN1-A1B12(568.419mm,158.641mm) on Top Layer And Pad CN1-A4B9(569.219mm,158.641mm) on Top Layer 
+   Violation between Clearance Constraint: (0.246mm < 0.4mm) Between Pad CN1-A1B12(568.419mm,158.641mm) on Top Layer And Track (569.219mm,158.641mm)(569.219mm,159.837mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad CN1-A4B9(569.219mm,158.641mm) on Top Layer And Pad CN1-B8(569.869mm,158.641mm) on Top Layer 
+   Violation between Clearance Constraint: (0.246mm < 0.4mm) Between Pad CN1-A4B9(569.219mm,158.641mm) on Top Layer And Track (567.465mm,158.641mm)(568.419mm,158.641mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad CN1-A5(570.369mm,158.641mm) on Top Layer And Pad CN1-B7(570.869mm,158.641mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad CN1-A5(570.369mm,158.641mm) on Top Layer And Pad CN1-B8(569.869mm,158.641mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad CN1-A5(570.369mm,158.641mm) on Top Layer And Track (570.869mm,158.641mm)(570.869mm,161.997mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad CN1-A6(571.369mm,158.641mm) on Top Layer And Pad CN1-A7(571.869mm,158.641mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad CN1-A6(571.369mm,158.641mm) on Top Layer And Pad CN1-B7(570.869mm,158.641mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad CN1-A6(571.369mm,158.641mm) on Top Layer And Track (570.869mm,158.641mm)(570.869mm,161.997mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad CN1-A6(571.369mm,158.641mm) on Top Layer And Track (571.869mm,158.641mm)(571.869mm,163.297mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad CN1-A7(571.869mm,158.641mm) on Top Layer And Pad CN1-B6(572.369mm,158.641mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad CN1-A7(571.869mm,158.641mm) on Top Layer And Track (571.369mm,157.56mm)(571.369mm,158.641mm) on Top Layer 
+   Violation between Clearance Constraint: (0.372mm < 0.4mm) Between Pad CN1-A7(571.869mm,158.641mm) on Top Layer And Track (571.369mm,157.56mm)(572.186mm,156.743mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad CN1-A7(571.869mm,158.641mm) on Top Layer And Track (571.369mm,158.641mm)(571.369mm,168.779mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad CN1-A7(571.869mm,158.641mm) on Top Layer And Track (572.369mm,156.927mm)(572.369mm,158.641mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad CN1-A8(572.869mm,158.641mm) on Top Layer And Pad CN1-B5(573.369mm,158.641mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad CN1-A8(572.869mm,158.641mm) on Top Layer And Pad CN1-B6(572.369mm,158.641mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad CN1-A8(572.869mm,158.641mm) on Top Layer And Track (572.369mm,156.927mm)(572.369mm,158.641mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad CN1-A8(572.869mm,158.641mm) on Top Layer And Track (573.369mm,158.641mm)(573.369mm,161.559mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad CN1-B1A12(574.82mm,158.641mm) on Top Layer And Pad CN1-B4A9(574.019mm,158.641mm) on Top Layer 
+   Violation between Clearance Constraint: (0.246mm < 0.4mm) Between Pad CN1-B1A12(574.82mm,158.641mm) on Top Layer And Track (574.019mm,158.641mm)(574.019mm,160.076mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad CN1-B4A9(574.019mm,158.641mm) on Top Layer And Pad CN1-B5(573.369mm,158.641mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad CN1-B4A9(574.019mm,158.641mm) on Top Layer And Track (573.369mm,158.641mm)(573.369mm,161.559mm) on Top Layer 
+   Violation between Clearance Constraint: (0.246mm < 0.4mm) Between Pad CN1-B4A9(574.019mm,158.641mm) on Top Layer And Track (574.82mm,158.641mm)(575.774mm,158.641mm) on Top Layer 
+   Violation between Clearance Constraint: (0.246mm < 0.4mm) Between Pad CN1-B5(573.369mm,158.641mm) on Top Layer And Track (574.019mm,158.641mm)(574.019mm,160.076mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad CN1-B6(572.369mm,158.641mm) on Top Layer And Track (571.869mm,158.641mm)(571.869mm,163.297mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad CN1-B7(570.869mm,158.641mm) on Top Layer And Track (570.369mm,158.641mm)(570.369mm,161.455mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad CN1-B7(570.869mm,158.641mm) on Top Layer And Track (571.369mm,157.56mm)(571.369mm,158.641mm) on Top Layer 
+   Violation between Clearance Constraint: (0.372mm < 0.4mm) Between Pad CN1-B7(570.869mm,158.641mm) on Top Layer And Track (571.369mm,157.56mm)(572.186mm,156.743mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad CN1-B7(570.869mm,158.641mm) on Top Layer And Track (571.369mm,158.641mm)(571.369mm,168.779mm) on Top Layer 
+   Violation between Clearance Constraint: (0.246mm < 0.4mm) Between Pad CN1-B8(569.869mm,158.641mm) on Top Layer And Track (569.219mm,158.641mm)(569.219mm,159.837mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad CN1-B8(569.869mm,158.641mm) on Top Layer And Track (570.369mm,158.641mm)(570.369mm,161.455mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad U3-1(635.915mm,197.275mm) on Top Layer And Pad U3-2(635.915mm,197.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-1(635.915mm,197.275mm) on Top Layer And Track (635.915mm,197.775mm)(640.019mm,197.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad U3-10(635.915mm,201.775mm) on Top Layer And Pad U3-11(635.915mm,202.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad U3-10(635.915mm,201.775mm) on Top Layer And Pad U3-9(635.915mm,201.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-10(635.915mm,201.775mm) on Top Layer And Track (635.915mm,201.275mm)(639.146mm,201.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-10(635.915mm,201.775mm) on Top Layer And Track (635.915mm,202.275mm)(637.936mm,202.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad U3-11(635.915mm,202.275mm) on Top Layer And Pad U3-12(635.915mm,202.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-11(635.915mm,202.275mm) on Top Layer And Track (635.915mm,201.775mm)(638.172mm,201.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-11(635.915mm,202.275mm) on Top Layer And Track (635.915mm,202.775mm)(635.915mm,203.404mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-12(635.915mm,202.775mm) on Top Layer And Track (635.915mm,202.275mm)(637.936mm,202.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad U3-13(634.415mm,204.275mm) on Top Layer And Pad U3-14(633.915mm,204.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.241mm < 0.4mm) Between Pad U3-13(634.415mm,204.275mm) on Top Layer And Track (633.897mm,204.275mm)(633.897mm,205.323mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad U3-14(633.915mm,204.275mm) on Top Layer And Pad U3-15(633.415mm,204.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.241mm < 0.4mm) Between Pad U3-14(633.915mm,204.275mm) on Top Layer And Track (633.397mm,204.275mm)(633.397mm,205.56mm) on Top Layer 
+   Violation between Clearance Constraint: (0.205mm < 0.4mm) Between Pad U3-14(633.915mm,204.275mm) on Top Layer And Track (634.397mm,204.275mm)(634.397mm,205.181mm) on Top Layer 
+   Violation between Clearance Constraint: (0.294mm < 0.4mm) Between Pad U3-14(633.915mm,204.275mm) on Top Layer And Track (634.397mm,205.181mm)(634.778mm,205.562mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad U3-15(633.415mm,204.275mm) on Top Layer And Pad U3-16(632.915mm,204.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.241mm < 0.4mm) Between Pad U3-15(633.415mm,204.275mm) on Top Layer And Track (632.897mm,204.275mm)(632.897mm,205.847mm) on Top Layer 
+   Violation between Clearance Constraint: (0.205mm < 0.4mm) Between Pad U3-15(633.415mm,204.275mm) on Top Layer And Track (633.897mm,204.275mm)(633.897mm,205.323mm) on Top Layer 
+   Violation between Clearance Constraint: (0.381mm < 0.4mm) Between Pad U3-15(633.415mm,204.275mm) on Top Layer And Track (633.897mm,205.323mm)(634.67mm,206.096mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad U3-16(632.915mm,204.275mm) on Top Layer And Pad U3-17(632.415mm,204.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.229mm < 0.4mm) Between Pad U3-16(632.915mm,204.275mm) on Top Layer And Track (632.409mm,204.281mm)(632.409mm,206.114mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-16(632.915mm,204.275mm) on Top Layer And Track (632.409mm,204.281mm)(632.415mm,204.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.205mm < 0.4mm) Between Pad U3-16(632.915mm,204.275mm) on Top Layer And Track (633.397mm,204.275mm)(633.397mm,205.56mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad U3-17(632.415mm,204.275mm) on Top Layer And Pad U3-18(631.915mm,204.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-17(632.415mm,204.275mm) on Top Layer And Track (631.915mm,204.275mm)(631.915mm,206.059mm) on Top Layer 
+   Violation between Clearance Constraint: (0.205mm < 0.4mm) Between Pad U3-17(632.415mm,204.275mm) on Top Layer And Track (632.897mm,204.275mm)(632.897mm,205.847mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad U3-18(631.915mm,204.275mm) on Top Layer And Pad U3-19(631.415mm,204.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.245mm < 0.4mm) Between Pad U3-18(631.915mm,204.275mm) on Top Layer And Track (631.393mm,204.297mm)(631.393mm,206.954mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-18(631.915mm,204.275mm) on Top Layer And Track (631.393mm,204.297mm)(631.415mm,204.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.217mm < 0.4mm) Between Pad U3-18(631.915mm,204.275mm) on Top Layer And Track (632.409mm,204.281mm)(632.409mm,206.114mm) on Top Layer 
+   Violation between Clearance Constraint: (0.217mm < 0.4mm) Between Pad U3-18(631.915mm,204.275mm) on Top Layer And Track (632.409mm,204.281mm)(632.415mm,204.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad U3-19(631.415mm,204.275mm) on Top Layer And Pad U3-20(630.915mm,204.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.202mm < 0.4mm) Between Pad U3-19(631.415mm,204.275mm) on Top Layer And Track (630.915mm,204.275mm)(630.936mm,204.296mm) on Top Layer 
+   Violation between Clearance Constraint: (0.202mm < 0.4mm) Between Pad U3-19(631.415mm,204.275mm) on Top Layer And Track (630.936mm,204.296mm)(630.936mm,206.731mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-19(631.415mm,204.275mm) on Top Layer And Track (631.915mm,204.275mm)(631.915mm,206.059mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad U3-2(635.915mm,197.775mm) on Top Layer And Pad U3-3(635.915mm,198.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-2(635.915mm,197.775mm) on Top Layer And Track (635.897mm,196.385mm)(635.897mm,197.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-2(635.915mm,197.775mm) on Top Layer And Track (635.915mm,198.275mm)(640.274mm,198.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad U3-20(630.915mm,204.275mm) on Top Layer And Pad U3-21(630.415mm,204.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.235mm < 0.4mm) Between Pad U3-20(630.915mm,204.275mm) on Top Layer And Track (630.403mm,204.287mm)(630.403mm,206.451mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-20(630.915mm,204.275mm) on Top Layer And Track (630.403mm,204.287mm)(630.415mm,204.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.201mm < 0.4mm) Between Pad U3-20(630.915mm,204.275mm) on Top Layer And Track (631.393mm,204.297mm)(631.393mm,206.954mm) on Top Layer 
+   Violation between Clearance Constraint: (0.201mm < 0.4mm) Between Pad U3-20(630.915mm,204.275mm) on Top Layer And Track (631.393mm,204.297mm)(631.415mm,204.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad U3-21(630.415mm,204.275mm) on Top Layer And Pad U3-22(629.915mm,204.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-21(630.415mm,204.275mm) on Top Layer And Track (629.915mm,204.275mm)(629.915mm,205.999mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-21(630.415mm,204.275mm) on Top Layer And Track (630.915mm,204.275mm)(630.936mm,204.296mm) on Top Layer 
+   Violation between Clearance Constraint: (0.244mm < 0.4mm) Between Pad U3-21(630.415mm,204.275mm) on Top Layer And Track (630.936mm,204.296mm)(630.936mm,206.731mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad U3-22(629.915mm,204.275mm) on Top Layer And Pad U3-23(629.415mm,204.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-22(629.915mm,204.275mm) on Top Layer And Track (629.415mm,202.619mm)(629.415mm,204.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-22(629.915mm,204.275mm) on Top Layer And Track (629.415mm,204.275mm)(629.415mm,205.585mm) on Top Layer 
+   Violation between Clearance Constraint: (0.211mm < 0.4mm) Between Pad U3-22(629.915mm,204.275mm) on Top Layer And Track (630.403mm,204.287mm)(630.403mm,206.451mm) on Top Layer 
+   Violation between Clearance Constraint: (0.211mm < 0.4mm) Between Pad U3-22(629.915mm,204.275mm) on Top Layer And Track (630.403mm,204.287mm)(630.415mm,204.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad U3-23(629.415mm,204.275mm) on Top Layer And Pad U3-24(628.915mm,204.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-23(629.415mm,204.275mm) on Top Layer And Track (626.626mm,204.275mm)(628.915mm,204.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-23(629.415mm,204.275mm) on Top Layer And Track (629.915mm,204.275mm)(629.915mm,205.999mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-24(628.915mm,204.275mm) on Top Layer And Track (629.415mm,202.619mm)(629.415mm,204.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-24(628.915mm,204.275mm) on Top Layer And Track (629.415mm,204.275mm)(629.415mm,205.585mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad U3-25(627.415mm,202.775mm) on Top Layer And Pad U3-26(627.415mm,202.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-25(627.415mm,202.775mm) on Top Layer And Track (619.313mm,202.275mm)(627.415mm,202.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad U3-26(627.415mm,202.275mm) on Top Layer And Pad U3-27(627.415mm,201.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-26(627.415mm,202.275mm) on Top Layer And Track (619.077mm,201.775mm)(627.415mm,201.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-26(627.415mm,202.275mm) on Top Layer And Track (619.55mm,202.775mm)(627.415mm,202.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad U3-27(627.415mm,201.775mm) on Top Layer And Pad U3-28(627.415mm,201.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-27(627.415mm,201.775mm) on Top Layer And Track (618.739mm,201.275mm)(627.415mm,201.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-27(627.415mm,201.775mm) on Top Layer And Track (619.313mm,202.275mm)(627.415mm,202.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad U3-28(627.415mm,201.275mm) on Top Layer And Pad U3-29(627.415mm,200.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-28(627.415mm,201.275mm) on Top Layer And Track (618.35mm,200.775mm)(627.415mm,200.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-28(627.415mm,201.275mm) on Top Layer And Track (619.077mm,201.775mm)(627.415mm,201.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad U3-29(627.415mm,200.775mm) on Top Layer And Pad U3-30(627.415mm,200.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-29(627.415mm,200.775mm) on Top Layer And Track (617.783mm,200.275mm)(627.415mm,200.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-29(627.415mm,200.775mm) on Top Layer And Track (618.739mm,201.275mm)(627.415mm,201.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad U3-3(635.915mm,198.275mm) on Top Layer And Pad U3-4(635.915mm,198.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-3(635.915mm,198.275mm) on Top Layer And Track (635.915mm,197.775mm)(640.019mm,197.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-3(635.915mm,198.275mm) on Top Layer And Track (635.915mm,198.775mm)(640.416mm,198.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad U3-30(627.415mm,200.275mm) on Top Layer And Pad U3-31(627.415mm,199.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-30(627.415mm,200.275mm) on Top Layer And Track (616.86mm,199.775mm)(627.415mm,199.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-30(627.415mm,200.275mm) on Top Layer And Track (618.35mm,200.775mm)(627.415mm,200.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad U3-31(627.415mm,199.775mm) on Top Layer And Pad U3-32(627.415mm,199.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-31(627.415mm,199.775mm) on Top Layer And Track (595.21mm,199.275mm)(627.415mm,199.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-31(627.415mm,199.775mm) on Top Layer And Track (617.783mm,200.275mm)(627.415mm,200.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad U3-32(627.415mm,199.275mm) on Top Layer And Pad U3-33(627.415mm,198.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-32(627.415mm,199.275mm) on Top Layer And Track (595.574mm,198.775mm)(627.415mm,198.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-32(627.415mm,199.275mm) on Top Layer And Track (616.86mm,199.775mm)(627.415mm,199.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad U3-33(627.415mm,198.775mm) on Top Layer And Pad U3-34(627.415mm,198.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-33(627.415mm,198.775mm) on Top Layer And Track (595.21mm,199.275mm)(627.415mm,199.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.226mm < 0.4mm) Between Pad U3-33(627.415mm,198.775mm) on Top Layer And Track (619.15mm,198.272mm)(627.412mm,198.272mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-33(627.415mm,198.775mm) on Top Layer And Track (627.412mm,198.272mm)(627.415mm,198.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad U3-34(627.415mm,198.275mm) on Top Layer And Pad U3-35(627.415mm,197.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-34(627.415mm,198.275mm) on Top Layer And Track (595.574mm,198.775mm)(627.415mm,198.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-34(627.415mm,198.275mm) on Top Layer And Track (622.666mm,197.775mm)(627.397mm,197.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-34(627.415mm,198.275mm) on Top Layer And Track (627.415mm,197.775mm)(629.575mm,197.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad U3-35(627.415mm,197.775mm) on Top Layer And Pad U3-36(627.415mm,197.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.22mm < 0.4mm) Between Pad U3-35(627.415mm,197.775mm) on Top Layer And Track (619.15mm,198.272mm)(627.412mm,198.272mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-35(627.415mm,197.775mm) on Top Layer And Track (627.397mm,196.837mm)(627.397mm,197.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.22mm < 0.4mm) Between Pad U3-35(627.415mm,197.775mm) on Top Layer And Track (627.412mm,198.272mm)(627.415mm,198.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-36(627.415mm,197.275mm) on Top Layer And Track (622.666mm,197.775mm)(627.397mm,197.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-36(627.415mm,197.275mm) on Top Layer And Track (627.415mm,197.775mm)(629.575mm,197.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad U3-37(628.915mm,195.775mm) on Top Layer And Pad U3-38(629.415mm,195.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-37(628.915mm,195.775mm) on Top Layer And Track (629.415mm,188.674mm)(629.415mm,195.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad U3-38(629.415mm,195.775mm) on Top Layer And Pad U3-39(629.915mm,195.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-38(629.415mm,195.775mm) on Top Layer And Track (628.915mm,192.467mm)(628.915mm,195.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-38(629.415mm,195.775mm) on Top Layer And Track (629.915mm,188.361mm)(629.915mm,195.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad U3-39(629.915mm,195.775mm) on Top Layer And Pad U3-40(630.415mm,195.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-39(629.915mm,195.775mm) on Top Layer And Track (629.415mm,188.674mm)(629.415mm,195.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-39(629.915mm,195.775mm) on Top Layer And Track (630.415mm,188.43mm)(630.415mm,195.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad U3-4(635.915mm,198.775mm) on Top Layer And Pad U3-5(635.915mm,199.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-4(635.915mm,198.775mm) on Top Layer And Track (635.915mm,198.275mm)(640.274mm,198.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-4(635.915mm,198.775mm) on Top Layer And Track (635.915mm,199.275mm)(640.601mm,199.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad U3-40(630.415mm,195.775mm) on Top Layer And Pad U3-41(630.915mm,195.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-40(630.415mm,195.775mm) on Top Layer And Track (629.915mm,188.361mm)(629.915mm,195.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-40(630.415mm,195.775mm) on Top Layer And Track (630.915mm,188.641mm)(630.915mm,195.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad U3-41(630.915mm,195.775mm) on Top Layer And Pad U3-42(631.415mm,195.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-41(630.915mm,195.775mm) on Top Layer And Track (630.415mm,188.43mm)(630.415mm,195.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-41(630.915mm,195.775mm) on Top Layer And Track (631.415mm,188.783mm)(631.415mm,195.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad U3-42(631.415mm,195.775mm) on Top Layer And Pad U3-43(631.915mm,195.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-42(631.415mm,195.775mm) on Top Layer And Track (630.915mm,188.641mm)(630.915mm,195.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-42(631.415mm,195.775mm) on Top Layer And Track (631.915mm,188.962mm)(631.915mm,195.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad U3-43(631.915mm,195.775mm) on Top Layer And Pad U3-44(632.415mm,195.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-43(631.915mm,195.775mm) on Top Layer And Track (631.415mm,188.783mm)(631.415mm,195.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-43(631.915mm,195.775mm) on Top Layer And Track (632.415mm,189.808mm)(632.415mm,195.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad U3-44(632.415mm,195.775mm) on Top Layer And Pad U3-45(632.915mm,195.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-44(632.415mm,195.775mm) on Top Layer And Track (631.915mm,188.962mm)(631.915mm,195.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-44(632.415mm,195.775mm) on Top Layer And Track (632.915mm,190.604mm)(632.915mm,195.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad U3-45(632.915mm,195.775mm) on Top Layer And Pad U3-46(633.415mm,195.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-45(632.915mm,195.775mm) on Top Layer And Track (632.415mm,189.808mm)(632.415mm,195.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-45(632.915mm,195.775mm) on Top Layer And Track (633.415mm,190.84mm)(633.415mm,195.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad U3-46(633.415mm,195.775mm) on Top Layer And Pad U3-47(633.915mm,195.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-46(633.415mm,195.775mm) on Top Layer And Track (632.915mm,190.604mm)(632.915mm,195.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.205mm < 0.4mm) Between Pad U3-46(633.415mm,195.775mm) on Top Layer And Track (633.897mm,194.651mm)(633.897mm,195.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-46(633.415mm,195.775mm) on Top Layer And Track (633.915mm,195.775mm)(633.915mm,198.045mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad U3-47(633.915mm,195.775mm) on Top Layer And Pad U3-48(634.415mm,195.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-47(633.915mm,195.775mm) on Top Layer And Track (633.415mm,190.84mm)(633.415mm,195.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-47(633.915mm,195.775mm) on Top Layer And Track (634.415mm,195.775mm)(635.288mm,195.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.241mm < 0.4mm) Between Pad U3-48(634.415mm,195.775mm) on Top Layer And Track (633.897mm,194.651mm)(633.897mm,195.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-48(634.415mm,195.775mm) on Top Layer And Track (633.915mm,195.775mm)(633.915mm,198.045mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad U3-5(635.915mm,199.275mm) on Top Layer And Pad U3-6(635.915mm,199.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-5(635.915mm,199.275mm) on Top Layer And Track (635.915mm,198.775mm)(640.416mm,198.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-5(635.915mm,199.275mm) on Top Layer And Track (635.915mm,199.775mm)(640.787mm,199.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad U3-6(635.915mm,199.775mm) on Top Layer And Pad U3-7(635.915mm,200.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-6(635.915mm,199.775mm) on Top Layer And Track (635.915mm,199.275mm)(640.601mm,199.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-6(635.915mm,199.775mm) on Top Layer And Track (635.915mm,200.275mm)(641.049mm,200.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad U3-7(635.915mm,200.275mm) on Top Layer And Pad U3-8(635.915mm,200.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-7(635.915mm,200.275mm) on Top Layer And Track (633.566mm,200.775mm)(635.915mm,200.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-7(635.915mm,200.275mm) on Top Layer And Track (635.915mm,199.775mm)(640.787mm,199.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-7(635.915mm,200.275mm) on Top Layer And Track (635.915mm,200.775mm)(640.982mm,200.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Pad U3-8(635.915mm,200.775mm) on Top Layer And Pad U3-9(635.915mm,201.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-8(635.915mm,200.775mm) on Top Layer And Track (635.915mm,200.275mm)(641.049mm,200.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-8(635.915mm,200.775mm) on Top Layer And Track (635.915mm,201.275mm)(639.146mm,201.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-9(635.915mm,201.275mm) on Top Layer And Track (633.566mm,200.775mm)(635.915mm,200.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-9(635.915mm,201.275mm) on Top Layer And Track (635.915mm,200.775mm)(640.982mm,200.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.223mm < 0.4mm) Between Pad U3-9(635.915mm,201.275mm) on Top Layer And Track (635.915mm,201.775mm)(638.172mm,201.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.273mm < 0.4mm) Between Pad U5-1(617.195mm,211.118mm) on Top Layer And Track (616.179mm,212.268mm)(618.261mm,212.268mm) on Top Layer 
+   Violation between Clearance Constraint: (0.311mm < 0.4mm) Between Region (0 hole(s)) Top Layer And Via (586.638mm,183.261mm) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (0.246mm < 0.4mm) Between Track (569.468mm,162.357mm)(570.369mm,161.455mm) on Top Layer And Track (570.869mm,158.641mm)(570.869mm,161.997mm) on Top Layer 
+   Violation between Clearance Constraint: (0.246mm < 0.4mm) Between Track (570.128mm,162.738mm)(570.869mm,161.997mm) on Top Layer And Track (571.369mm,158.641mm)(571.369mm,168.779mm) on Top Layer 
+   Violation between Clearance Constraint: (0.246mm < 0.4mm) Between Track (570.369mm,158.641mm)(570.369mm,161.455mm) on Top Layer And Track (570.869mm,158.641mm)(570.869mm,161.997mm) on Top Layer 
+   Violation between Clearance Constraint: (0.246mm < 0.4mm) Between Track (570.869mm,158.641mm)(570.869mm,161.997mm) on Top Layer And Track (571.369mm,157.56mm)(571.369mm,158.641mm) on Top Layer 
+   Violation between Clearance Constraint: (0.246mm < 0.4mm) Between Track (570.869mm,158.641mm)(570.869mm,161.997mm) on Top Layer And Track (571.369mm,158.641mm)(571.369mm,168.779mm) on Top Layer 
+   Violation between Clearance Constraint: (0.246mm < 0.4mm) Between Track (571.369mm,157.56mm)(571.369mm,158.641mm) on Top Layer And Track (571.869mm,158.641mm)(571.869mm,163.297mm) on Top Layer 
+   Violation between Clearance Constraint: (0.246mm < 0.4mm) Between Track (571.369mm,158.641mm)(571.369mm,168.779mm) on Top Layer And Track (571.869mm,158.641mm)(571.869mm,163.297mm) on Top Layer 
+   Violation between Clearance Constraint: (0.246mm < 0.4mm) Between Track (571.369mm,158.641mm)(571.369mm,168.779mm) on Top Layer And Track (571.869mm,163.297mm)(571.869mm,168.594mm) on Top Layer 
+   Violation between Clearance Constraint: (0.246mm < 0.4mm) Between Track (571.369mm,158.641mm)(571.369mm,168.779mm) on Top Layer And Track (571.869mm,163.297mm)(572.922mm,163.297mm) on Top Layer 
+   Violation between Clearance Constraint: (0.246mm < 0.4mm) Between Track (571.369mm,158.641mm)(571.369mm,168.779mm) on Top Layer And Track (571.869mm,168.594mm)(574.497mm,171.221mm) on Top Layer 
+   Violation between Clearance Constraint: (0.231mm < 0.4mm) Between Track (571.369mm,168.779mm)(574.396mm,171.806mm) on Top Layer And Track (571.869mm,163.297mm)(571.869mm,168.594mm) on Top Layer 
+   Violation between Clearance Constraint: (0.231mm < 0.4mm) Between Track (571.369mm,168.779mm)(574.396mm,171.806mm) on Top Layer And Track (571.869mm,168.594mm)(574.497mm,171.221mm) on Top Layer 
+   Violation between Clearance Constraint: (0.231mm < 0.4mm) Between Track (571.369mm,168.779mm)(574.396mm,171.806mm) on Top Layer And Track (574.497mm,171.221mm)(584.505mm,171.221mm) on Top Layer 
+   Violation between Clearance Constraint: (0.33mm < 0.4mm) Between Track (571.869mm,168.594mm)(574.497mm,171.221mm) on Top Layer And Track (574.396mm,171.806mm)(584.378mm,171.806mm) on Top Layer 
+   Violation between Clearance Constraint: (0.33mm < 0.4mm) Between Track (574.396mm,171.806mm)(584.378mm,171.806mm) on Top Layer And Track (574.497mm,171.221mm)(584.505mm,171.221mm) on Top Layer 
+   Violation between Clearance Constraint: (0.249mm < 0.4mm) Between Track (574.396mm,171.806mm)(584.378mm,171.806mm) on Top Layer And Track (584.505mm,171.221mm)(587.88mm,174.596mm) on Top Layer 
+   Violation between Clearance Constraint: (0.33mm < 0.4mm) Between Track (574.497mm,171.221mm)(584.505mm,171.221mm) on Top Layer And Track (584.378mm,171.806mm)(585.267mm,172.695mm) on Top Layer 
+   Violation between Clearance Constraint: (0.249mm < 0.4mm) Between Track (584.378mm,171.806mm)(585.267mm,172.695mm) on Top Layer And Track (584.505mm,171.221mm)(587.88mm,174.596mm) on Top Layer 
+   Violation between Clearance Constraint: (0.249mm < 0.4mm) Between Track (584.505mm,171.221mm)(587.88mm,174.596mm) on Top Layer And Track (585.267mm,172.695mm)(587.426mm,174.854mm) on Top Layer 
+   Violation between Clearance Constraint: (0.249mm < 0.4mm) Between Track (584.505mm,171.221mm)(587.88mm,174.596mm) on Top Layer And Track (587.426mm,174.854mm)(587.426mm,183.261mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Track (585.267mm,172.695mm)(587.426mm,174.854mm) on Top Layer And Track (587.88mm,174.596mm)(587.88mm,185.41mm) on Top Layer 
+   Violation between Clearance Constraint: (0.286mm < 0.4mm) Between Track (585.572mm,180.641mm)(585.572mm,186.131mm) on Top Layer And Via (586.638mm,183.261mm) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Track (586.638mm,183.261mm)(587.426mm,183.261mm) on Top Layer And Track (587.88mm,174.596mm)(587.88mm,185.41mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Track (587.426mm,174.854mm)(587.426mm,183.261mm) on Top Layer And Track (587.88mm,174.596mm)(587.88mm,185.41mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Track (587.426mm,183.261mm)(587.426mm,185.598mm) on Top Layer And Track (587.88mm,174.596mm)(587.88mm,185.41mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Track (587.426mm,185.598mm)(590.067mm,188.239mm) on Top Layer And Track (587.88mm,174.596mm)(587.88mm,185.41mm) on Top Layer 
+   Violation between Clearance Constraint: (0.337mm < 0.4mm) Between Track (589.991mm,185.725mm)(617.144mm,185.725mm) on Bottom Layer And Via (610.006mm,186.842mm) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (0.21mm < 0.4mm) Between Track (589.991mm,185.725mm)(617.144mm,185.725mm) on Bottom Layer And Via (612.75mm,186.715mm) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (0.381mm < 0.4mm) Between Track (592.887mm,206.121mm)(614.731mm,206.121mm) on Top Layer And Track (593.674mm,206.756mm)(614.832mm,206.756mm) on Top Layer 
+   Violation between Clearance Constraint: (0.267mm < 0.4mm) Between Track (592.887mm,206.121mm)(614.731mm,206.121mm) on Top Layer And Track (614.832mm,206.756mm)(619.313mm,202.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.381mm < 0.4mm) Between Track (593.217mm,209.144mm)(594.97mm,207.391mm) on Top Layer And Track (593.674mm,206.756mm)(614.832mm,206.756mm) on Top Layer 
+   Violation between Clearance Constraint: (0.381mm < 0.4mm) Between Track (593.674mm,206.756mm)(614.832mm,206.756mm) on Top Layer And Track (594.97mm,207.391mm)(614.934mm,207.391mm) on Top Layer 
+   Violation between Clearance Constraint: (0.381mm < 0.4mm) Between Track (593.674mm,206.756mm)(614.832mm,206.756mm) on Top Layer And Track (614.731mm,206.121mm)(619.077mm,201.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.267mm < 0.4mm) Between Track (593.674mm,206.756mm)(614.832mm,206.756mm) on Top Layer And Track (614.934mm,207.391mm)(619.55mm,202.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.305mm < 0.4mm) Between Track (594.487mm,209.677mm)(596.214mm,207.95mm) on Top Layer And Track (594.97mm,207.391mm)(614.934mm,207.391mm) on Top Layer 
+   Violation between Clearance Constraint: (0.305mm < 0.4mm) Between Track (594.97mm,207.391mm)(614.934mm,207.391mm) on Top Layer And Track (596.214mm,207.95mm)(615.696mm,207.95mm) on Top Layer 
+   Violation between Clearance Constraint: (0.381mm < 0.4mm) Between Track (594.97mm,207.391mm)(614.934mm,207.391mm) on Top Layer And Track (614.832mm,206.756mm)(619.313mm,202.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.246mm < 0.4mm) Between Track (595.21mm,199.275mm)(627.415mm,199.275mm) on Top Layer And Track (595.574mm,198.775mm)(627.415mm,198.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.249mm < 0.4mm) Between Track (595.574mm,198.775mm)(627.415mm,198.775mm) on Top Layer And Track (615.112mm,194.234mm)(619.15mm,198.272mm) on Top Layer 
+   Violation between Clearance Constraint: (0.249mm < 0.4mm) Between Track (595.574mm,198.775mm)(627.415mm,198.775mm) on Top Layer And Track (619.15mm,198.272mm)(627.412mm,198.272mm) on Top Layer 
+   Violation between Clearance Constraint: (0.305mm < 0.4mm) Between Track (596.214mm,207.95mm)(615.696mm,207.95mm) on Top Layer And Track (614.934mm,207.391mm)(619.55mm,202.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.279mm < 0.4mm) Between Track (612.826mm,201.422mm)(613.842mm,200.406mm) on Bottom Layer And Track (614.375mm,197.815mm)(614.375mm,201.549mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.362mm < 0.4mm) Between Track (613.207mm,202.438mm)(616.687mm,202.438mm) on Top Layer And Via (614.375mm,201.549mm) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (0.254mm < 0.4mm) Between Track (613.842mm,197.637mm)(618.541mm,192.938mm) on Bottom Layer And Track (619.049mm,189.535mm)(619.049mm,193.142mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.267mm < 0.4mm) Between Track (614.731mm,206.121mm)(619.077mm,201.775mm) on Top Layer And Track (614.832mm,206.756mm)(619.313mm,202.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.267mm < 0.4mm) Between Track (614.731mm,206.121mm)(619.077mm,201.775mm) on Top Layer And Track (619.313mm,202.275mm)(627.415mm,202.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.321mm < 0.4mm) Between Track (614.832mm,198.171mm)(619.709mm,193.294mm) on Bottom Layer And Track (619.049mm,189.535mm)(619.049mm,193.142mm) on Bottom Layer 
+   Violation between Clearance Constraint: (0.267mm < 0.4mm) Between Track (614.832mm,206.756mm)(619.313mm,202.275mm) on Top Layer And Track (614.934mm,207.391mm)(619.55mm,202.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.246mm < 0.4mm) Between Track (614.832mm,206.756mm)(619.313mm,202.275mm) on Top Layer And Track (619.077mm,201.775mm)(627.415mm,201.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.267mm < 0.4mm) Between Track (614.832mm,206.756mm)(619.313mm,202.275mm) on Top Layer And Track (619.55mm,202.775mm)(627.415mm,202.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.246mm < 0.4mm) Between Track (614.934mm,207.391mm)(619.55mm,202.775mm) on Top Layer And Track (619.313mm,202.275mm)(627.415mm,202.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.254mm < 0.4mm) Between Track (616.306mm,207.34mm)(628.574mm,207.34mm) on Top Layer And Track (618.38mm,207.848mm)(629.006mm,207.848mm) on Top Layer 
+   Violation between Clearance Constraint: (0.381mm < 0.4mm) Between Track (616.306mm,207.34mm)(628.574mm,207.34mm) on Top Layer And Track (620.243mm,206.096mm)(620.725mm,206.578mm) on Top Layer 
+   Violation between Clearance Constraint: (0.381mm < 0.4mm) Between Track (616.306mm,207.34mm)(628.574mm,207.34mm) on Top Layer And Track (620.725mm,206.578mm)(623.573mm,206.578mm) on Top Layer 
+   Violation between Clearance Constraint: (0.381mm < 0.4mm) Between Track (616.306mm,207.34mm)(628.574mm,207.34mm) on Top Layer And Track (623.573mm,206.578mm)(624.46mm,205.691mm) on Top Layer 
+   Violation between Clearance Constraint: (0.237mm < 0.4mm) Between Track (618.38mm,207.848mm)(629.006mm,207.848mm) on Top Layer And Track (618.465mm,209.55mm)(619.676mm,208.339mm) on Top Layer 
+   Violation between Clearance Constraint: (0.254mm < 0.4mm) Between Track (618.38mm,207.848mm)(629.006mm,207.848mm) on Top Layer And Track (628.574mm,207.34mm)(629.915mm,205.999mm) on Top Layer 
+   Violation between Clearance Constraint: (0.246mm < 0.4mm) Between Track (619.077mm,201.775mm)(627.415mm,201.775mm) on Top Layer And Track (619.313mm,202.275mm)(627.415mm,202.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.243mm < 0.4mm) Between Track (619.15mm,198.272mm)(627.412mm,198.272mm) on Top Layer And Track (622.111mm,197.22mm)(622.666mm,197.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.243mm < 0.4mm) Between Track (619.15mm,198.272mm)(627.412mm,198.272mm) on Top Layer And Track (622.666mm,197.775mm)(627.397mm,197.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.243mm < 0.4mm) Between Track (619.15mm,198.272mm)(627.412mm,198.272mm) on Top Layer And Track (627.415mm,197.775mm)(629.575mm,197.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.246mm < 0.4mm) Between Track (619.313mm,202.275mm)(627.415mm,202.275mm) on Top Layer And Track (619.55mm,202.775mm)(627.415mm,202.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.398mm < 0.4mm) Between Track (621.741mm,192.938mm)(640.537mm,192.938mm) on Bottom Layer And Via (623.911mm,193.991mm) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (0.246mm < 0.4mm) Between Track (627.558mm,191.11mm)(628.915mm,192.467mm) on Top Layer And Track (629.415mm,188.674mm)(629.415mm,195.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.246mm < 0.4mm) Between Track (628.421mm,206.578mm)(629.415mm,205.585mm) on Top Layer And Track (629.915mm,204.275mm)(629.915mm,205.999mm) on Top Layer 
+   Violation between Clearance Constraint: (0.321mm < 0.4mm) Between Track (628.574mm,187.833mm)(629.415mm,188.674mm) on Top Layer And Track (629.528mm,187.974mm)(629.915mm,188.361mm) on Top Layer 
+   Violation between Clearance Constraint: (0.246mm < 0.4mm) Between Track (628.574mm,187.833mm)(629.415mm,188.674mm) on Top Layer And Track (629.915mm,188.361mm)(629.915mm,195.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.234mm < 0.4mm) Between Track (628.574mm,207.34mm)(629.915mm,205.999mm) on Top Layer And Track (630.403mm,204.287mm)(630.403mm,206.451mm) on Top Layer 
+   Violation between Clearance Constraint: (0.321mm < 0.4mm) Between Track (629.006mm,207.848mm)(630.19mm,206.664mm) on Top Layer And Track (630.5mm,207.167mm)(630.936mm,206.731mm) on Top Layer 
+   Violation between Clearance Constraint: (0.246mm < 0.4mm) Between Track (629.415mm,188.674mm)(629.415mm,195.775mm) on Top Layer And Track (629.915mm,188.361mm)(629.915mm,195.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.246mm < 0.4mm) Between Track (629.415mm,204.275mm)(629.415mm,205.585mm) on Top Layer And Track (629.915mm,204.275mm)(629.915mm,205.999mm) on Top Layer 
+   Violation between Clearance Constraint: (0.251mm < 0.4mm) Between Track (629.528mm,187.974mm)(629.915mm,188.361mm) on Top Layer And Track (630.415mm,188.43mm)(630.415mm,195.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.251mm < 0.4mm) Between Track (629.528mm,187.974mm)(629.915mm,188.361mm) on Top Layer And Track (630.415mm,188.43mm)(632.308mm,186.538mm) on Top Layer 
+   Violation between Clearance Constraint: (0.246mm < 0.4mm) Between Track (629.915mm,188.361mm)(629.915mm,195.775mm) on Top Layer And Track (630.415mm,188.43mm)(630.415mm,195.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.246mm < 0.4mm) Between Track (629.915mm,188.361mm)(629.915mm,195.775mm) on Top Layer And Track (630.415mm,188.43mm)(632.308mm,186.538mm) on Top Layer 
+   Violation between Clearance Constraint: (0.234mm < 0.4mm) Between Track (629.915mm,204.275mm)(629.915mm,205.999mm) on Top Layer And Track (630.403mm,204.287mm)(630.403mm,206.451mm) on Top Layer 
+   Violation between Clearance Constraint: (0.234mm < 0.4mm) Between Track (629.915mm,204.275mm)(629.915mm,205.999mm) on Top Layer And Track (630.403mm,204.287mm)(630.415mm,204.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.321mm < 0.4mm) Between Track (630.19mm,206.664mm)(630.19mm,206.664mm) on Top Layer And Track (630.5mm,207.167mm)(630.936mm,206.731mm) on Top Layer 
+   Violation between Clearance Constraint: (0.321mm < 0.4mm) Between Track (630.19mm,206.664mm)(630.403mm,206.451mm) on Top Layer And Track (630.5mm,207.167mm)(630.936mm,206.731mm) on Top Layer 
+   Violation between Clearance Constraint: (0.321mm < 0.4mm) Between Track (630.403mm,204.287mm)(630.403mm,206.451mm) on Top Layer And Track (630.5mm,207.167mm)(630.936mm,206.731mm) on Top Layer 
+   Violation between Clearance Constraint: (0.259mm < 0.4mm) Between Track (630.403mm,204.287mm)(630.403mm,206.451mm) on Top Layer And Track (630.915mm,204.275mm)(630.936mm,204.296mm) on Top Layer 
+   Violation between Clearance Constraint: (0.246mm < 0.4mm) Between Track (630.403mm,204.287mm)(630.415mm,204.275mm) on Top Layer And Track (630.915mm,204.275mm)(630.936mm,204.296mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Track (630.915mm,188.641mm)(632.46mm,187.096mm) on Top Layer And Track (631.415mm,188.783mm)(632.645mm,187.554mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Track (630.915mm,188.641mm)(632.46mm,187.096mm) on Top Layer And Track (632.645mm,187.554mm)(645.846mm,187.554mm) on Top Layer 
+   Violation between Clearance Constraint: (0.203mm < 0.4mm) Between Track (630.915mm,204.275mm)(630.936mm,204.296mm) on Top Layer And Track (631.393mm,204.297mm)(631.415mm,204.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.203mm < 0.4mm) Between Track (630.936mm,204.296mm)(630.936mm,206.731mm) on Top Layer And Track (631.393mm,204.297mm)(631.415mm,204.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.246mm < 0.4mm) Between Track (631.393mm,204.297mm)(631.415mm,204.275mm) on Top Layer And Track (631.915mm,204.275mm)(631.915mm,206.059mm) on Top Layer 
+   Violation between Clearance Constraint: (0.226mm < 0.4mm) Between Track (631.415mm,188.783mm)(632.645mm,187.554mm) on Top Layer And Track (631.915mm,188.962mm)(631.915mm,195.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.226mm < 0.4mm) Between Track (631.415mm,188.783mm)(632.645mm,187.554mm) on Top Layer And Track (631.915mm,188.962mm)(632.765mm,188.112mm) on Top Layer 
+   Violation between Clearance Constraint: (0.203mm < 0.4mm) Between Track (631.415mm,188.783mm)(632.645mm,187.554mm) on Top Layer And Track (632.46mm,187.096mm)(639.902mm,187.096mm) on Top Layer 
+   Violation between Clearance Constraint: (0.226mm < 0.4mm) Between Track (631.415mm,188.783mm)(632.645mm,187.554mm) on Top Layer And Track (632.765mm,188.112mm)(650.748mm,188.112mm) on Top Layer 
+   Violation between Clearance Constraint: (0.305mm < 0.4mm) Between Track (632.308mm,186.538mm)(634.594mm,186.538mm) on Top Layer And Track (632.46mm,187.096mm)(639.902mm,187.096mm) on Top Layer 
+   Violation between Clearance Constraint: (0.234mm < 0.4mm) Between Track (632.409mm,204.281mm)(632.409mm,206.114mm) on Top Layer And Track (632.897mm,204.275mm)(632.897mm,205.847mm) on Top Layer 
+   Violation between Clearance Constraint: (0.234mm < 0.4mm) Between Track (632.409mm,204.281mm)(632.409mm,206.114mm) on Top Layer And Track (632.897mm,205.847mm)(634.111mm,207.061mm) on Top Layer 
+   Violation between Clearance Constraint: (0.228mm < 0.4mm) Between Track (632.409mm,204.281mm)(632.415mm,204.275mm) on Top Layer And Track (632.897mm,204.275mm)(632.897mm,205.847mm) on Top Layer 
+   Violation between Clearance Constraint: (0.302mm < 0.4mm) Between Track (632.409mm,206.114mm)(632.409mm,207.577mm) on Top Layer And Track (632.897mm,204.275mm)(632.897mm,205.847mm) on Top Layer 
+   Violation between Clearance Constraint: (0.302mm < 0.4mm) Between Track (632.409mm,206.114mm)(632.409mm,207.577mm) on Top Layer And Track (632.897mm,205.847mm)(634.111mm,207.061mm) on Top Layer 
+   Violation between Clearance Constraint: (0.203mm < 0.4mm) Between Track (632.46mm,187.096mm)(639.902mm,187.096mm) on Top Layer And Track (632.645mm,187.554mm)(645.846mm,187.554mm) on Top Layer 
+   Violation between Clearance Constraint: (0.203mm < 0.4mm) Between Track (632.645mm,187.554mm)(645.846mm,187.554mm) on Top Layer And Track (639.902mm,187.096mm)(640.704mm,186.295mm) on Top Layer 
+   Violation between Clearance Constraint: (0.366mm < 0.4mm) Between Track (632.645mm,187.554mm)(645.846mm,187.554mm) on Top Layer And Via (642.504mm,186.66mm) from Top Layer to Bottom Layer 
+   Violation between Clearance Constraint: (0.305mm < 0.4mm) Between Track (632.765mm,188.112mm)(650.748mm,188.112mm) on Top Layer And Track (645.846mm,187.554mm)(646.292mm,187.107mm) on Top Layer 
+   Violation between Clearance Constraint: (0.246mm < 0.4mm) Between Track (632.897mm,204.275mm)(632.897mm,205.847mm) on Top Layer And Track (633.397mm,204.275mm)(633.397mm,205.56mm) on Top Layer 
+   Violation between Clearance Constraint: (0.246mm < 0.4mm) Between Track (632.897mm,204.275mm)(632.897mm,205.847mm) on Top Layer And Track (633.397mm,205.56mm)(634.39mm,206.553mm) on Top Layer 
+   Violation between Clearance Constraint: (0.303mm < 0.4mm) Between Track (632.897mm,205.847mm)(634.111mm,207.061mm) on Top Layer And Track (633.397mm,204.275mm)(633.397mm,205.56mm) on Top Layer 
+   Violation between Clearance Constraint: (0.303mm < 0.4mm) Between Track (632.897mm,205.847mm)(634.111mm,207.061mm) on Top Layer And Track (633.397mm,205.56mm)(634.39mm,206.553mm) on Top Layer 
+   Violation between Clearance Constraint: (0.303mm < 0.4mm) Between Track (632.897mm,205.847mm)(634.111mm,207.061mm) on Top Layer And Track (634.39mm,206.553mm)(637.032mm,206.553mm) on Top Layer 
+   Violation between Clearance Constraint: (0.246mm < 0.4mm) Between Track (633.397mm,204.275mm)(633.397mm,205.56mm) on Top Layer And Track (633.897mm,204.275mm)(633.897mm,205.323mm) on Top Layer 
+   Violation between Clearance Constraint: (0.254mm < 0.4mm) Between Track (633.397mm,205.56mm)(634.39mm,206.553mm) on Top Layer And Track (634.111mm,207.061mm)(636.829mm,207.061mm) on Top Layer 
+   Violation between Clearance Constraint: (0.264mm < 0.4mm) Between Track (633.897mm,194.651mm)(633.897mm,195.775mm) on Top Layer And Track (634.415mm,195.775mm)(635.288mm,195.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.246mm < 0.4mm) Between Track (633.897mm,204.275mm)(633.897mm,205.323mm) on Top Layer And Track (634.397mm,204.275mm)(634.397mm,205.181mm) on Top Layer 
+   Violation between Clearance Constraint: (0.246mm < 0.4mm) Between Track (633.897mm,204.275mm)(633.897mm,205.323mm) on Top Layer And Track (634.397mm,205.181mm)(634.778mm,205.562mm) on Top Layer 
+   Violation between Clearance Constraint: (0.254mm < 0.4mm) Between Track (634.111mm,207.061mm)(636.829mm,207.061mm) on Top Layer And Track (634.39mm,206.553mm)(637.032mm,206.553mm) on Top Layer 
+   Violation between Clearance Constraint: (0.249mm < 0.4mm) Between Track (634.111mm,207.061mm)(636.829mm,207.061mm) on Top Layer And Track (637.032mm,206.553mm)(639.547mm,209.067mm) on Top Layer 
+   Violation between Clearance Constraint: (0.213mm < 0.4mm) Between Track (634.39mm,206.553mm)(637.032mm,206.553mm) on Top Layer And Track (637.235mm,206.096mm)(640.004mm,208.864mm) on Top Layer 
+   Violation between Clearance Constraint: (0.305mm < 0.4mm) Between Track (634.67mm,188.849mm)(656.793mm,188.849mm) on Top Layer And Track (634.848mm,189.408mm)(662.381mm,189.408mm) on Top Layer 
+   Violation between Clearance Constraint: (0.213mm < 0.4mm) Between Track (634.67mm,206.096mm)(637.235mm,206.096mm) on Top Layer And Track (637.362mm,205.562mm)(640.182mm,208.382mm) on Top Layer 
+   Violation between Clearance Constraint: (0.249mm < 0.4mm) Between Track (634.778mm,205.562mm)(637.362mm,205.562mm) on Top Layer And Track (635.915mm,203.404mm)(640.436mm,207.924mm) on Top Layer 
+   Violation between Clearance Constraint: (0.279mm < 0.4mm) Between Track (634.778mm,205.562mm)(637.362mm,205.562mm) on Top Layer And Track (637.235mm,206.096mm)(640.004mm,208.864mm) on Top Layer 
+   Violation between Clearance Constraint: (0.305mm < 0.4mm) Between Track (634.848mm,189.408mm)(662.381mm,189.408mm) on Top Layer And Track (656.793mm,188.849mm)(657.468mm,188.174mm) on Top Layer 
+   Violation between Clearance Constraint: (0.246mm < 0.4mm) Between Track (635.897mm,196.385mm)(635.897mm,197.275mm) on Top Layer And Track (635.915mm,197.775mm)(640.019mm,197.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.246mm < 0.4mm) Between Track (635.915mm,199.275mm)(640.601mm,199.275mm) on Top Layer And Track (635.915mm,199.775mm)(640.787mm,199.775mm) on Top Layer 
+   Violation between Clearance Constraint: (0.246mm < 0.4mm) Between Track (635.915mm,199.775mm)(640.787mm,199.775mm) on Top Layer And Track (635.915mm,200.275mm)(641.049mm,200.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.285mm < 0.4mm) Between Track (635.915mm,199.775mm)(640.787mm,199.775mm) on Top Layer And Track (641.049mm,200.275mm)(643.712mm,197.612mm) on Top Layer 
+   Violation between Clearance Constraint: (0.246mm < 0.4mm) Between Track (635.915mm,200.775mm)(640.982mm,200.775mm) on Top Layer And Track (635.915mm,201.275mm)(639.146mm,201.275mm) on Top Layer 
+   Violation between Clearance Constraint: (0.246mm < 0.4mm) Between Track (635.915mm,200.775mm)(640.982mm,200.775mm) on Top Layer And Track (639.146mm,201.275mm)(641.68mm,203.81mm) on Top Layer 
+   Violation between Clearance Constraint: (0.25mm < 0.4mm) Between Track (635.915mm,200.775mm)(640.982mm,200.775mm) on Top Layer And Track (641.049mm,200.275mm)(643.712mm,197.612mm) on Top Layer 
+   Violation between Clearance Constraint: (0.249mm < 0.4mm) Between Track (635.915mm,203.404mm)(640.436mm,207.924mm) on Top Layer And Track (637.362mm,205.562mm)(640.182mm,208.382mm) on Top Layer 
+   Violation between Clearance Constraint: (0.213mm < 0.4mm) Between Track (637.032mm,206.553mm)(639.547mm,209.067mm) on Top Layer And Track (637.235mm,206.096mm)(640.004mm,208.864mm) on Top Layer 
+   Violation between Clearance Constraint: (0.213mm < 0.4mm) Between Track (637.235mm,206.096mm)(640.004mm,208.864mm) on Top Layer And Track (637.362mm,205.562mm)(640.182mm,208.382mm) on Top Layer 
+   Violation between Clearance Constraint: (0.213mm < 0.4mm) Between Track (637.235mm,206.096mm)(640.004mm,208.864mm) on Top Layer And Track (639.547mm,209.067mm)(639.547mm,210.661mm) on Top Layer 
+   Violation between Clearance Constraint: (0.285mm < 0.4mm) Between Track (640.787mm,199.775mm)(640.922mm,199.64mm) on Top Layer And Track (641.049mm,200.275mm)(643.712mm,197.612mm) on Top Layer 
+   Violation between Clearance Constraint: (0.25mm < 0.4mm) Between Track (640.982mm,200.775mm)(641.35mm,201.143mm) on Top Layer And Track (641.049mm,200.275mm)(643.712mm,197.612mm) on Top Layer 
+   Violation between Clearance Constraint: (0.285mm < 0.4mm) Between Track (644.119mm,195.072mm)(650.469mm,195.072mm) on Top Layer And Track (650.354mm,195.611mm)(654.458mm,199.715mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Track (644.497mm,196.065mm)(650.166mm,196.065mm) on Top Layer And Track (650.354mm,195.611mm)(654.458mm,199.715mm) on Top Layer 
+   Violation between Clearance Constraint: (0.249mm < 0.4mm) Between Track (647.446mm,206.553mm)(651.478mm,210.585mm) on Top Layer And Track (651.586mm,209.982mm)(661.492mm,209.982mm) on Top Layer 
+   Violation between Clearance Constraint: (0.2mm < 0.4mm) Between Track (650.166mm,196.065mm)(653.948mm,199.847mm) on Top Layer And Track (650.354mm,195.611mm)(654.458mm,199.715mm) on Top Layer 
+   Violation between Clearance Constraint: (0.349mm < 0.4mm) Between Track (651.478mm,210.585mm)(663.296mm,210.585mm) on Top Layer And Track (651.586mm,209.982mm)(661.492mm,209.982mm) on Top Layer 
+   Violation between Clearance Constraint: (0.349mm < 0.4mm) Between Track (651.478mm,210.585mm)(663.296mm,210.585mm) on Top Layer And Track (661.492mm,209.982mm)(662.686mm,208.788mm) on Top Layer 
+Rule Violations :335
+
+Processing Rule : Clearance Constraint (Gap=0.4mm) (InNamedPolygon('GND_L01_P001') Or InNamedPolygon('GND_L02_P000')),(All)
+Rule Violations :0
+
+Processing Rule : Short-Circuit Constraint (Allowed=No) (All),(All)
+Rule Violations :0
+
+Processing Rule : Un-Routed Net Constraint ( (All) )
+Rule Violations :0
+
+Processing Rule : Modified Polygon (Allow modified: No), (Allow shelved: No)
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=0.254mm) (Max=0.762mm) (Preferred=0.508mm) (All)
+   Violation between Width Constraint: Track (565.633mm,166.983mm)(565.633mm,182.702mm) on Bottom Layer Actual Width = 1mm, Target Width = 0.762mm
+   Violation between Width Constraint: Track (565.633mm,166.983mm)(566.079mm,166.537mm) on Bottom Layer Actual Width = 1mm, Target Width = 0.762mm
+   Violation between Width Constraint: Track (566.079mm,166.537mm)(578.318mm,166.537mm) on Bottom Layer Actual Width = 1mm, Target Width = 0.762mm
+   Violation between Width Constraint: Track (578.318mm,166.537mm)(579.003mm,165.852mm) on Bottom Layer Actual Width = 1mm, Target Width = 0.762mm
+   Violation between Width Constraint: Track (579.003mm,165.227mm)(579.003mm,165.852mm) on Bottom Layer Actual Width = 1mm, Target Width = 0.762mm
+Rule Violations :5
+
+Processing Rule : Power Plane Connect Rule(Relief Connect )(Expansion=0.508mm) (Conductor Width=0.254mm) (Air Gap=0.254mm) (Entries=4) (All)
+Rule Violations :0
+
+Processing Rule : Hole Size Constraint (Min=0.025mm) (Max=2.54mm) (All)
+   Violation between Hole Size Constraint: (3.2mm > 2.54mm) Pad Free-6(555.752mm,155.956mm) on Multi-Layer Actual Hole Size = 3.2mm
+   Violation between Hole Size Constraint: (3.2mm > 2.54mm) Pad Free-6(555.752mm,230.632mm) on Multi-Layer Actual Hole Size = 3.2mm
+   Violation between Hole Size Constraint: (3.2mm > 2.54mm) Pad Free-6(682.752mm,155.956mm) on Multi-Layer Actual Hole Size = 3.2mm
+   Violation between Hole Size Constraint: (3.2mm > 2.54mm) Pad Free-6(682.752mm,230.632mm) on Multi-Layer Actual Hole Size = 3.2mm
+Rule Violations :4
+
+Processing Rule : Hole To Hole Clearance (Gap=0.254mm) (All),(All)
+Rule Violations :0
+
+Processing Rule : Minimum Solder Mask Sliver (Gap=0.254mm) (All),(All)
+Rule Violations :0
+
+Processing Rule : Silk To Solder Mask (Clearance=0.254mm) (IsPad),(All)
+Rule Violations :0
+
+Processing Rule : Silk to Silk (Clearance=0.254mm) (All),(All)
+Rule Violations :0
+
+Processing Rule : Net Antennae (Tolerance=0mm) (All)
+Rule Violations :0
+
+Processing Rule : Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator'))
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And Small Component CN10-KF128-2P-P5.0-TH (633.933mm,228.575mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And Small Component CN11-KF128-2P-P5.0-TH (593.852mm,228.575mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And Small Component CN12-KF128-2P-P5.0-TH (573.761mm,228.6mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And Small Component CN13-KF128-2P-P5.0-TH (603.798mm,228.575mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And Small Component CN2-KF128-2P-P5.0-TH (674.014mm,228.575mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And Small Component CN3-KF128-2P-P5.0-TH (663.981mm,228.549mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And Small Component CN4-KF128-2P-P5.0-TH (613.842mm,228.575mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And Small Component CN5-KF128-2P-P5.0-TH (653.974mm,228.575mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And Small Component CN6-KF128-2P-P5.0-TH (623.875mm,228.549mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And Small Component CN8-KF128-2P-P5.0-TH (643.941mm,228.575mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And Small Component CN9-KF128-2P-P5.0-TH (583.844mm,228.6mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component C16-100nF (660.883mm,213.563mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component C17-100nF (614.451mm,213.716mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component C18-100nF (635.813mm,213.665mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component C19-100nF (586.74mm,214.071mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R10-10k (608.457mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R11-10k (673.608mm,220.98mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R12-10k (613.918mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R13-10k (668.528mm,220.98mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R14-10k (628.777mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R15-10k (663.448mm,220.98mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R16-10k (623.468mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R17-10k (659.003mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R18-10k (619.1mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R19-10k (654.05mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R20-10k (583.463mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R21-10k (648.64mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R22-10k (588.721mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R23-10k (643.128mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R24-10k (593.446mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R25-10k (638.632mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R26-10k (598.475mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R27-10k (633.324mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R28-10k (603.453mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R9-10k (678.688mm,221.096mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SOIC Component U4-ULN2003-SM (667.741mm,213.335mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SOIC Component U5-ULN2003-SM (621.64mm,213.868mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SOIC Component U6-ULN2003-SM (642.722mm,213.411mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SOIC Component U7-ULN2003-SM (593.852mm,213.868mm) on Top Layer 
+Rule Violations :39
+
+Processing Rule : Room Designator_2 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator'))
+   Violation between Room Definition: Between Room Designator_2 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And Small Component CN10-KF128-2P-P5.0-TH (633.933mm,228.575mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_2 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And Small Component CN11-KF128-2P-P5.0-TH (593.852mm,228.575mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_2 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And Small Component CN12-KF128-2P-P5.0-TH (573.761mm,228.6mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_2 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And Small Component CN13-KF128-2P-P5.0-TH (603.798mm,228.575mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_2 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And Small Component CN2-KF128-2P-P5.0-TH (674.014mm,228.575mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_2 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And Small Component CN3-KF128-2P-P5.0-TH (663.981mm,228.549mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_2 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And Small Component CN4-KF128-2P-P5.0-TH (613.842mm,228.575mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_2 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And Small Component CN5-KF128-2P-P5.0-TH (653.974mm,228.575mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_2 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And Small Component CN6-KF128-2P-P5.0-TH (623.875mm,228.549mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_2 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And Small Component CN8-KF128-2P-P5.0-TH (643.941mm,228.575mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_2 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And Small Component CN9-KF128-2P-P5.0-TH (583.844mm,228.6mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_2 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component C16-100nF (660.883mm,213.563mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_2 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component C17-100nF (614.451mm,213.716mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_2 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component C18-100nF (635.813mm,213.665mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_2 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component C19-100nF (586.74mm,214.071mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_2 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R10-10k (608.457mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_2 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R11-10k (673.608mm,220.98mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_2 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R12-10k (613.918mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_2 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R13-10k (668.528mm,220.98mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_2 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R14-10k (628.777mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_2 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R15-10k (663.448mm,220.98mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_2 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R16-10k (623.468mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_2 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R17-10k (659.003mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_2 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R18-10k (619.1mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_2 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R19-10k (654.05mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_2 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R20-10k (583.463mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_2 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R21-10k (648.64mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_2 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R22-10k (588.721mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_2 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R23-10k (643.128mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_2 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R24-10k (593.446mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_2 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R25-10k (638.632mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_2 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R26-10k (598.475mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_2 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R27-10k (633.324mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_2 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R28-10k (603.453mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_2 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R9-10k (678.688mm,221.096mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_2 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SOIC Component U4-ULN2003-SM (667.741mm,213.335mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_2 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SOIC Component U5-ULN2003-SM (621.64mm,213.868mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_2 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SOIC Component U6-ULN2003-SM (642.722mm,213.411mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_2 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SOIC Component U7-ULN2003-SM (593.852mm,213.868mm) on Top Layer 
+Rule Violations :39
+
+Processing Rule : Room Designator_3 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator'))
+   Violation between Room Definition: Between Room Designator_3 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And Small Component CN10-KF128-2P-P5.0-TH (633.933mm,228.575mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_3 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And Small Component CN11-KF128-2P-P5.0-TH (593.852mm,228.575mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_3 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And Small Component CN12-KF128-2P-P5.0-TH (573.761mm,228.6mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_3 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And Small Component CN13-KF128-2P-P5.0-TH (603.798mm,228.575mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_3 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And Small Component CN2-KF128-2P-P5.0-TH (674.014mm,228.575mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_3 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And Small Component CN3-KF128-2P-P5.0-TH (663.981mm,228.549mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_3 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And Small Component CN4-KF128-2P-P5.0-TH (613.842mm,228.575mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_3 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And Small Component CN5-KF128-2P-P5.0-TH (653.974mm,228.575mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_3 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And Small Component CN6-KF128-2P-P5.0-TH (623.875mm,228.549mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_3 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And Small Component CN8-KF128-2P-P5.0-TH (643.941mm,228.575mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_3 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And Small Component CN9-KF128-2P-P5.0-TH (583.844mm,228.6mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_3 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component C16-100nF (660.883mm,213.563mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_3 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component C17-100nF (614.451mm,213.716mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_3 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component C18-100nF (635.813mm,213.665mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_3 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component C19-100nF (586.74mm,214.071mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_3 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R10-10k (608.457mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_3 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R11-10k (673.608mm,220.98mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_3 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R12-10k (613.918mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_3 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R13-10k (668.528mm,220.98mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_3 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R14-10k (628.777mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_3 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R15-10k (663.448mm,220.98mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_3 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R16-10k (623.468mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_3 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R17-10k (659.003mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_3 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R18-10k (619.1mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_3 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R19-10k (654.05mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_3 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R20-10k (583.463mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_3 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R21-10k (648.64mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_3 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R22-10k (588.721mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_3 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R23-10k (643.128mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_3 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R24-10k (593.446mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_3 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R25-10k (638.632mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_3 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R26-10k (598.475mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_3 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R27-10k (633.324mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_3 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R28-10k (603.453mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_3 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R9-10k (678.688mm,221.096mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_3 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SOIC Component U4-ULN2003-SM (667.741mm,213.335mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_3 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SOIC Component U5-ULN2003-SM (621.64mm,213.868mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_3 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SOIC Component U6-ULN2003-SM (642.722mm,213.411mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator_3 (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SOIC Component U7-ULN2003-SM (593.852mm,213.868mm) on Top Layer 
+Rule Violations :39
+
+Processing Rule : Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator'))
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And Small Component CN10-KF128-2P-P5.0-TH (633.933mm,228.575mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And Small Component CN11-KF128-2P-P5.0-TH (593.852mm,228.575mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And Small Component CN12-KF128-2P-P5.0-TH (573.761mm,228.6mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And Small Component CN13-KF128-2P-P5.0-TH (603.798mm,228.575mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And Small Component CN2-KF128-2P-P5.0-TH (674.014mm,228.575mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And Small Component CN3-KF128-2P-P5.0-TH (663.981mm,228.549mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And Small Component CN4-KF128-2P-P5.0-TH (613.842mm,228.575mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And Small Component CN5-KF128-2P-P5.0-TH (653.974mm,228.575mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And Small Component CN6-KF128-2P-P5.0-TH (623.875mm,228.549mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And Small Component CN8-KF128-2P-P5.0-TH (643.941mm,228.575mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And Small Component CN9-KF128-2P-P5.0-TH (583.844mm,228.6mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component C16-100nF (660.883mm,213.563mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component C17-100nF (614.451mm,213.716mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component C18-100nF (635.813mm,213.665mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component C19-100nF (586.74mm,214.071mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R10-10k (608.457mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R11-10k (673.608mm,220.98mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R12-10k (613.918mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R13-10k (668.528mm,220.98mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R14-10k (628.777mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R15-10k (663.448mm,220.98mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R16-10k (623.468mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R17-10k (659.003mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R18-10k (619.1mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R19-10k (654.05mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R20-10k (583.463mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R21-10k (648.64mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R22-10k (588.721mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R23-10k (643.128mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R24-10k (593.446mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R25-10k (638.632mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R26-10k (598.475mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R27-10k (633.324mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R28-10k (603.453mm,221.183mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SMT Small Component R9-10k (678.688mm,221.096mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SOIC Component U4-ULN2003-SM (667.741mm,213.335mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SOIC Component U5-ULN2003-SM (621.64mm,213.868mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SOIC Component U6-ULN2003-SM (642.722mm,213.411mm) on Top Layer 
+   Violation between Room Definition: Between Room Designator (Bounding Region = (0mm, 0mm, 50.8mm, 25.4mm) (InComponentClass('Designator')) And SOIC Component U7-ULN2003-SM (593.852mm,213.868mm) on Top Layer 
+Rule Violations :39
+
+Processing Rule : Height Constraint (Min=0mm) (Max=25.4mm) (Prefered=12.7mm) (All)
+Rule Violations :0
+
+
+Violations Detected : 500
+Waived Violations : 0
+Time Elapsed        : 00:00:01

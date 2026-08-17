@@ -1,0 +1,5 @@
+Removed Pin From Net: NetName=GND Pin=CN17-2
+Added Pin To Net: NetName=VCC_INDO Pin=CN17-2
+Added Room: Name=Designator
+Added Room: Name=Designator
+Added Room: Name=Designator

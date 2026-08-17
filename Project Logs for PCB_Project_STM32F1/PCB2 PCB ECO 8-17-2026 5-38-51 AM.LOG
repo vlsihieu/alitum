@@ -1,0 +1,7 @@
+Removed Pin From Net: NetName=+5 Pin=C15-1
+Removed Pin From Net: NetName=+5 Pin=STM_PROBE-4
+Added Pin To Net: NetName=+3.3 Pin=C15-1
+Added Pin To Net: NetName=+3.3 Pin=STM_PROBE-4
+Change Room Name: Old Name=Designator_3 New Name=Designator
+Added Room: Name=Designator
+Added Room: Name=Designator

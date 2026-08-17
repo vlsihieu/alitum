@@ -1,0 +1,6 @@
+Added Component: Designator=C6(C-CHIP-0805-T0.95-SM)
+Added Pin To Net: NetName=GND Pin=C6-1
+Added Pin To Net: NetName=+5 Pin=C6-2
+Change Room Name: Old Name=Designator_3 New Name=Designator
+Added Room: Name=Designator
+Added Room: Name=Designator

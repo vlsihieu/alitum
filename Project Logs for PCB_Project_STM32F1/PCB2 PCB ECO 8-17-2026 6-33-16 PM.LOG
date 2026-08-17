@@ -1,0 +1,10 @@
+Added Pin To Net: NetName=USB_DM Pin=R29-1
+Added Pin To Net: NetName=USB_DP Pin=R38-1
+Added Pin To Net: NetName=NetR43_1 Pin=U3-29
+Added Pin To Net: NetName=NetR30_1 Pin=U3-30
+Added Pin To Net: NetName=NetR55_1 Pin=U3-31
+Added Pin To Net: NetName=USB_DM Pin=U8-4
+Added Pin To Net: NetName=USB_DP Pin=U13-4
+Change Room Name: Old Name=Designator_5 New Name=Designator
+Added Room: Name=Designator
+Added Room: Name=Designator

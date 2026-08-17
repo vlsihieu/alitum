@@ -1,0 +1,7 @@
+Removed Pin From Net: NetName=NetU3_38 Pin=U7-1
+Removed Pin From Net: NetName=NetU3_33 Pin=U7-4
+Added Pin To Net: NetName=NetU3_28 Pin=U7-1
+Added Pin To Net: NetName=NetU3_25 Pin=U7-4
+Added Room: Name=Designator
+Added Room: Name=Designator
+Added Room: Name=Designator

@@ -1,0 +1,7 @@
+Removed Pin From Net: NetName=OUT5 Pin=CN11-1
+Removed Pin From Net: NetName=OUT9 Pin=CN13-1
+Added Pin To Net: NetName=OUT9 Pin=CN11-1
+Added Pin To Net: NetName=OUT5 Pin=CN13-1
+Change Room Name: Old Name=Designator_3 New Name=Designator
+Added Room: Name=Designator
+Added Room: Name=Designator

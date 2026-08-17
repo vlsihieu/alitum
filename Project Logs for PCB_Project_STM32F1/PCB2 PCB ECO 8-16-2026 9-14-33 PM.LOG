@@ -1,0 +1,5 @@
+Removed Pin From Net: NetName=+3.3 Pin=C9-1
+Removed Pin From Net: NetName=GND Pin=C9-2
+Added Room: Name=Designator
+Added Room: Name=Designator
+Added Room: Name=Designator

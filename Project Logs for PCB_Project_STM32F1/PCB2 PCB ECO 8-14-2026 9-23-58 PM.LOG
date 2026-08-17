@@ -1,0 +1,16 @@
+Removed Pin From Net: NetName=GND Pin=CN7-1
+Removed Pin From Net: NetName=GND Pin=CN7-2
+Added Component: Designator=CN7(KF128-2P-P5.0-TH)
+Add component. Clean all parameters for all variants
+Added Pin To Net: NetName=GND Pin=CN7-1
+Added Pin To Net: NetName=NetCN7_2 Pin=CN7-2
+Added Pin To Net: NetName=NetCN7_2 Pin=D2-1
+Added Net: Name=NetCN7_2
+Added Member To Class: ClassName=Designator Member=Component CN2 KF128-2P-P5.0-TH
+Added Member To Class: ClassName=Designator Member=Component CN3 KF128-2P-P5.0-TH
+Added Member To Class: ClassName=Designator Member=Component CN4 KF128-2P-P5.0-TH
+Added Member To Class: ClassName=Designator Member=Component CN5 KF128-2P-P5.0-TH
+Added Member To Class: ClassName=Designator Member=Component CN6 KF128-2P-P5.0-TH
+Change Room Name: Old Name=Designator_3 New Name=Designator
+Added Room: Name=Designator
+Added Room: Name=Designator

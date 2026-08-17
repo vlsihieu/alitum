@@ -1,0 +1,133 @@
+Removed Pin From Net: NetName=OUT11 Pin=CN2-1
+Removed Pin From Net: NetName=OUT12 Pin=CN2-2
+Removed Pin From Net: NetName=OUT13 Pin=CN2-3
+Removed Pin From Net: NetName=OUT14 Pin=CN2-4
+Removed Pin From Net: NetName=OUT15 Pin=CN2-5
+Removed Pin From Net: NetName=OUT16 Pin=CN2-6
+Removed Pin From Net: NetName=OUT17 Pin=CN2-7
+Removed Pin From Net: NetName=OUT18 Pin=CN2-8
+Removed Pin From Net: NetName=OUT19 Pin=CN2-9
+Removed Pin From Net: NetName=OUT20 Pin=CN2-10
+Removed Pin From Net: NetName=GND Pin=CN2-11
+Removed Pin From Net: NetName=VCC_INDO Pin=CN2-12
+Removed Pin From Net: NetName=OUT1 Pin=CN3-1
+Removed Pin From Net: NetName=OUT2 Pin=CN3-2
+Removed Pin From Net: NetName=OUT3 Pin=CN3-3
+Removed Pin From Net: NetName=OUT4 Pin=CN3-4
+Removed Pin From Net: NetName=OUT5 Pin=CN3-5
+Removed Pin From Net: NetName=OUT6 Pin=CN3-6
+Removed Pin From Net: NetName=OUT7 Pin=CN3-7
+Removed Pin From Net: NetName=OUT8 Pin=CN3-8
+Removed Pin From Net: NetName=OUT9 Pin=CN3-9
+Removed Pin From Net: NetName=OUT10 Pin=CN3-10
+Removed Pin From Net: NetName=OPTO_6 Pin=CN4-1
+Removed Pin From Net: NetName=OPTO_5 Pin=CN4-2
+Removed Pin From Net: NetName=OPTO_4 Pin=CN4-3
+Removed Pin From Net: NetName=OPTO_3 Pin=CN4-4
+Removed Pin From Net: NetName=OPTO_2 Pin=CN4-5
+Removed Pin From Net: NetName=OPTO_1 Pin=CN4-6
+Removed Pin From Net: NetName=OPTO_12 Pin=CN5-1
+Removed Pin From Net: NetName=OPTO_11 Pin=CN5-2
+Removed Pin From Net: NetName=OPTO_10 Pin=CN5-3
+Removed Pin From Net: NetName=OPTO_9 Pin=CN5-4
+Removed Pin From Net: NetName=OPTO_8 Pin=CN5-5
+Removed Pin From Net: NetName=OPTO_7 Pin=CN5-6
+Removed Pin From Net: NetName=GND Pin=CN6-1
+Removed Pin From Net: NetName=GND Pin=CN6-2
+Removed Pin From Net: NetName=OPTO_16 Pin=CN6-3
+Removed Pin From Net: NetName=OPTO_15 Pin=CN6-4
+Removed Pin From Net: NetName=OPTO_14 Pin=CN6-5
+Removed Pin From Net: NetName=OPTO_13 Pin=CN6-6
+Added Component: Designator=CN2(KF128-2P-P5.0-TH)
+Add component. Clean all parameters for all variants
+Added Component: Designator=CN3(KF128-2P-P5.0-TH)
+Add component. Clean all parameters for all variants
+Added Component: Designator=CN4(KF128-2P-P5.0-TH)
+Add component. Clean all parameters for all variants
+Added Component: Designator=CN5(KF128-2P-P5.0-TH)
+Add component. Clean all parameters for all variants
+Added Component: Designator=CN6(KF128-2P-P5.0-TH)
+Add component. Clean all parameters for all variants
+Added Component: Designator=CN8(KF128-2P-P5.0-TH)
+Add component. Clean all parameters for all variants
+Added Component: Designator=CN9(KF128-2P-P5.0-TH)
+Add component. Clean all parameters for all variants
+Added Component: Designator=CN10(KF128-2P-P5.0-TH)
+Add component. Clean all parameters for all variants
+Added Component: Designator=CN11(KF128-2P-P5.0-TH)
+Add component. Clean all parameters for all variants
+Added Component: Designator=CN12(KF128-2P-P5.0-TH)
+Add component. Clean all parameters for all variants
+Added Component: Designator=CN13(KF128-2P-P5.0-TH)
+Add component. Clean all parameters for all variants
+Added Component: Designator=CN14(KF128-2P-P5.0-TH)
+Add component. Clean all parameters for all variants
+Added Component: Designator=CN15(KF128-2P-P5.0-TH)
+Add component. Clean all parameters for all variants
+Added Component: Designator=CN16(KF128-2P-P5.0-TH)
+Add component. Clean all parameters for all variants
+Added Component: Designator=CN17(KF128-2P-P5.0-TH)
+Add component. Clean all parameters for all variants
+Added Component: Designator=CN18(KF128-2P-P5.0-TH)
+Add component. Clean all parameters for all variants
+Added Component: Designator=CN19(KF128-2P-P5.0-TH)
+Add component. Clean all parameters for all variants
+Added Component: Designator=CN20(KF128-2P-P5.0-TH)
+Add component. Clean all parameters for all variants
+Added Component: Designator=CN21(KF128-2P-P5.0-TH)
+Add component. Clean all parameters for all variants
+Added Component: Designator=CN22(KF128-2P-P5.0-TH)
+Add component. Clean all parameters for all variants
+Added Pin To Net: NetName=OUT11 Pin=CN2-1
+Added Pin To Net: NetName=OUT12 Pin=CN2-2
+Added Pin To Net: NetName=OUT13 Pin=CN3-1
+Added Pin To Net: NetName=OUT14 Pin=CN3-2
+Added Pin To Net: NetName=OUT1 Pin=CN4-1
+Added Pin To Net: NetName=OUT2 Pin=CN4-2
+Added Pin To Net: NetName=OUT15 Pin=CN5-1
+Added Pin To Net: NetName=OUT16 Pin=CN5-2
+Added Pin To Net: NetName=OUT3 Pin=CN6-1
+Added Pin To Net: NetName=OUT4 Pin=CN6-2
+Added Pin To Net: NetName=OUT17 Pin=CN8-1
+Added Pin To Net: NetName=OUT18 Pin=CN8-2
+Added Pin To Net: NetName=OUT5 Pin=CN9-1
+Added Pin To Net: NetName=OUT6 Pin=CN9-2
+Added Pin To Net: NetName=OUT19 Pin=CN10-1
+Added Pin To Net: NetName=OUT20 Pin=CN10-2
+Added Pin To Net: NetName=OUT7 Pin=CN11-1
+Added Pin To Net: NetName=OUT8 Pin=CN11-2
+Added Pin To Net: NetName=GND Pin=CN12-1
+Added Pin To Net: NetName=VCC_INDO Pin=CN12-2
+Added Pin To Net: NetName=OUT9 Pin=CN13-1
+Added Pin To Net: NetName=OUT10 Pin=CN13-2
+Added Pin To Net: NetName=OPTO_12 Pin=CN14-1
+Added Pin To Net: NetName=OPTO_11 Pin=CN14-2
+Added Pin To Net: NetName=OPTO_14 Pin=CN15-1
+Added Pin To Net: NetName=OPTO_13 Pin=CN15-2
+Added Pin To Net: NetName=OPTO_15 Pin=CN16-1
+Added Pin To Net: NetName=OPTO_16 Pin=CN16-2
+Added Pin To Net: NetName=GND Pin=CN17-1
+Added Pin To Net: NetName=GND Pin=CN17-2
+Added Pin To Net: NetName=OPTO_2 Pin=CN18-1
+Added Pin To Net: NetName=OPTO_1 Pin=CN18-2
+Added Pin To Net: NetName=OPTO_4 Pin=CN19-1
+Added Pin To Net: NetName=OPTO_3 Pin=CN19-2
+Added Pin To Net: NetName=OPTO_6 Pin=CN20-1
+Added Pin To Net: NetName=OPTO_5 Pin=CN20-2
+Added Pin To Net: NetName=OPTO_8 Pin=CN21-1
+Added Pin To Net: NetName=OPTO_7 Pin=CN21-2
+Added Pin To Net: NetName=OPTO_10 Pin=CN22-1
+Added Pin To Net: NetName=OPTO_9 Pin=CN22-2
+Added Member To Class: ClassName=Designator Member=Component CN4 KF128-2P-P5.0-TH
+Added Member To Class: ClassName=Designator Member=Component CN5 KF128-2P-P5.0-TH
+Added Member To Class: ClassName=Designator Member=Component CN6 KF128-2P-P5.0-TH
+Added Member To Class: ClassName=Designator Member=Component CN8 KF128-2P-P5.0-TH
+Added Member To Class: ClassName=Designator Member=Component CN9 KF128-2P-P5.0-TH
+Added Member To Class: ClassName=Designator Member=Component CN10 KF128-2P-P5.0-TH
+Added Member To Class: ClassName=Designator Member=Component CN11 KF128-2P-P5.0-TH
+Added Member To Class: ClassName=Designator Member=Component CN12 KF128-2P-P5.0-TH
+Added Member To Class: ClassName=Designator Member=Component CN13 KF128-2P-P5.0-TH
+Added Room: Name=Designator
+Added Room: Name=Designator
+Added Room: Name=Designator
+Added Room: Name=Designator

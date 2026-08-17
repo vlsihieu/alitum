@@ -1,0 +1,11 @@
+Removed Pin From Net: NetName=GND Pin=VIN-1
+Added Component: Designator=CN7(KF128HL-2P-5.08-TH)
+Added Pin To Net: NetName=GND Pin=CN7-1
+Added Pin To Net: NetName=GND Pin=CN7-2
+Added Pin To Net: NetName=NetCN7_3 Pin=CN7-3
+Added Pin To Net: NetName=NetCN7_3 Pin=CN7-4
+Added Pin To Net: NetName=NetCN7_3 Pin=D2-1
+Added Net: Name=NetCN7_3
+Change Room Name: Old Name=Designator_1 New Name=Designator
+Added Room: Name=Designator
+Added Room: Name=Designator

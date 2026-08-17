@@ -1,0 +1,18 @@
+Removed Pin From Net: NetName=OUT5 Pin=CN9-1
+Removed Pin From Net: NetName=OUT7 Pin=CN11-1
+Removed Pin From Net: NetName=+5 Pin=D1-1
+Change Component Designator: OldDesignator=U? NewDesignator=U1
+Added Component: Designator=C22(C-CHIP-0805-T0.95-SM)
+Add component. Clean all parameters for all variants
+Added Component: Designator=C23(C-CHIP-0805-T0.95-SM)
+Add component. Clean all parameters for all variants
+Added Pin To Net: NetName=GND Pin=C22-1
+Added Pin To Net: NetName=+3.3 Pin=C22-2
+Added Pin To Net: NetName=GND Pin=C23-1
+Added Pin To Net: NetName=+5 Pin=C23-2
+Added Pin To Net: NetName=OUT7 Pin=CN9-1
+Added Pin To Net: NetName=OUT5 Pin=CN11-1
+Added Pin To Net: NetName=+5 Pin=U2-3
+Change Room Name: Old Name=Designator_3 New Name=Designator
+Added Room: Name=Designator
+Added Room: Name=Designator
